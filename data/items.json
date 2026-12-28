@@ -507,6 +507,29 @@
    }
   },
   {
+   "url": "https://arxiv.org/abs/2612.41034v1",
+   "title": "Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast",
+   "summary": "Large speech recognizers are trained without explicit phonetic knowledge. We test whether such knowledge adds to what Whisper has learned from data, using the Korean lenis-aspirated-fortis contrast in read speech. In Seoul Korean, the lenis-aspirated distinction is shifting from voice onset time (VOT), the cue that separates stop categories in many languages, to the fundamental frequency (F0) of the following vowel. Confusions within this series made up at most 1.01% of Whisper's character error",
+   "date": "2026-12-24T14:15:02+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, voice"
+    }
+   }
+  },
+  {
    "url": "https://arxiv.org/abs/2612.41016v1",
    "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
    "summary": "Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to these changes insufficiently assessed. We introduce EvolvingResearch, a multi-turn benchmark that supports fair, turn-by-turn comparisons of deep research agents' ability to adapt to evolving user requirements across 4 scenarios motivated by real-world research needs. Building on DRACO tasks and their ",
@@ -668,6 +691,29 @@
    }
   },
   {
+   "url": "https://arxiv.org/abs/2612.40932v1",
+   "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+   "summary": "Can a model answer spoken reasoning questions yet misunderstand \"What is your name?\" We adapted 14.95 million speech interface parameters on one RTX PRO 6000 Blackwell GPU, keeping a previously adapted Qwen4-35B-A3B frozen. SherryOmni 1.0 processes continuous speech without an intermediate transcript and voices only the visible answer. The BF16, FP8 and NVFP4 builds share the final acoustic checkpoint, transfer210 at step 1,000. At low reasoning effort the first BF16 run answered 938/1,000 BBH, ",
+   "date": "2026-12-24T12:55:30+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 5,
+     "why": "speech, voice, transcri"
+    }
+   }
+  },
+  {
    "url": "https://arxiv.org/abs/2612.40924v1",
    "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
    "summary": "Motivated by reports of tool-using agents acting without permission, we study why such failures can persist even when training rewards only compliant outcomes. In paired simulations where one record determines whether to act or seek approval, we prove that the violation rate on denied requests is at least the fraction of authorized requests completed successfully without checking. Yet a correct guess earns as much as a decision based on evidence, and rare denials give the agent few opportunities",
@@ -733,6 +779,29 @@
     "voice": {
      "score": 0,
      "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40726v1",
+   "title": "Modeling Emotion in German Ordinary Speech",
+   "summary": "Emotion recognition models are typically developed and evaluated using speech recorded under controlled emotional conditions, yet they are increasingly applied in broader communicative contexts, where emotion-related cues may be subtle and not clearly aligned with discrete categories. This study investigates how emotion-related model outputs are distributed in German speech across different speaking tasks. Using the Pertsch corpus, speech data from 30 native German speakers performing seven spea",
+   "date": "2026-12-24T10:23:02+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
     }
    }
   },
@@ -825,6 +894,29 @@
     "voice": {
      "score": 0,
      "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40611v1",
+   "title": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+   "summary": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions. This study presents a novel framework leveraging Whisper---a state-of-the-art multilingual speech recognition model---for comprehensive AD detection through dual acoustic-linguistic analysis and systematic transfer learning optimization. To overcome Whisper's contextual fragmentation in s",
+   "date": "2026-12-24T08:53:19+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, transcri"
     }
    }
   },
@@ -1013,6 +1105,29 @@
    }
   },
   {
+   "url": "https://arxiv.org/abs/2612.40385v1",
+   "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
+   "summary": "Cloned voices have been shown to be more intelligible in noise than their human originals, but evidence comes largely from a single proprietary commercial system. To assess the generalisability of this benefit, we compared four open-source voice-cloning systems across ten talkers and four noise levels. Within each system, we further contrasted zero-shot and speaker-specific fine-tuning to examine how adapting model parameters to individual talkers, potentially enabling closer reproduction of tal",
+   "date": "2026-12-24T05:57:43+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, voice"
+    }
+   }
+  },
+  {
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
    "title": "anthropics/claude-code: v2.1.358",
    "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
@@ -1059,6 +1174,167 @@
    }
   },
   {
+   "url": "https://arxiv.org/abs/2612.39974v1",
+   "title": "SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It",
+   "summary": "Recent speech LLMs can both listen and speak, typically by adapting a text LLM to speech representations. However, this adaptation demands substantial paired data and training compute, and often degrades the underlying text LLM's capabilities. We instead ask whether speech can be represented solely in plain text so that any frozen text LLM can process it directly. We propose SpeechReader, whose encoder describes an utterance's spectrogram in SpectroText, a plain-text sequence of phones annotated",
+   "date": "2026-12-23T21:08:37+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.39586v1",
+   "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+   "summary": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing the speech. We show that these frame-level acoustic features are, on average, harder to predict from the last encoder block than from the first. To address this, we propose Deep Cross-Layer Attention (DCA) to give later blocks access to sp",
+   "date": "2026-12-23T17:37:18+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.38790v1",
+   "title": "Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech",
+   "summary": "Caesura is an English text-to-speech model that learned to talk from conversation before it learned to read. We teach it Kazakh, Russian and mixed speech without changing its architecture: Cyrillic words get their own BPE tokens, Cyrillic letters serve as phoneme symbols, and a language tag opens the text. Version 1.2 is fine-tuned from the English weights on 2,004 hours of speech, 698 of them Kazakh podcast conversation, in about 18 GPU hours. On held-out data a recogniser understands it about ",
+   "date": "2026-12-23T10:33:30+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.38703v1",
+   "title": "End-to-end Streaming Speaker-Attributed ASR for Continuous Audio",
+   "summary": "Speaker-attributed automatic speech recognition (SA-ASR) on continuous audio must answer \"who spoke what and when\" as the audio arrives: transcribing overlapping speech, attributing every word to a speaker, and keeping those speaker labels consistent over recordings with no fixed end, all at low latency. Most existing SA-ASR systems assume offline processing of short, pre-segmented audio, and streaming systems either do not scale to long recordings or sacrifice accuracy. We present SPARC, an end",
+   "date": "2026-12-23T09:34:01+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 5,
+     "why": "speech, audio, asr, transcri"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.38633v1",
+   "title": "VOX: Language Models Speak in Waveforms",
+   "summary": "Across generative modalities, a foundational question is re-emerging: must generative models rely on lossy tokenizers and separate decoders, or can they operate directly in raw signal space? While pixel-space vision models (e.g., JiT, PixelDiT) show that large-patch x-prediction with hierarchical refinement eliminates VAEs, zero-shot TTS still relies heavily on discrete codecs, continuous codec latents, or mel-spectrograms with external vocoders. First-generation raw-waveform TTS models such as ",
+   "date": "2026-12-23T09:04:35+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "tts"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.38581v1",
+   "title": "ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation",
+   "summary": "Reinforcement learning (RL) post-training can effectively align text-to-speech with human preferences, yet extending it to speech expressiveness leaves two open questions: can we automatically construct expressiveness preferences to augment human annotations, thereby training a reliable judge, and can we deploy such a judge as a reward model to guide RL post-training? To answer both questions, we introduce \\textbf{ExpCritic}, a human-aligned expressiveness judge trained via \\textbf{bidirectional",
+   "date": "2026-12-23T08:35:18+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "judge"
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.38500v1",
+   "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+   "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a bro",
+   "date": "2026-12-23T07:39:44+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "audio"
+    }
+   }
+  },
+  {
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
    "title": "anthropics/claude-code: v2.1.357",
    "summary": "What's changed Bug fixes and reliability improvements",
@@ -1078,6 +1354,29 @@
     "voice": {
      "score": 0,
      "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.38097v1",
+   "title": "A Narrowband, Low-Delay Radio Autoencoder for Speech over HF Radio with Emergent Pilots",
+   "summary": "Recent work in the field of HF speech communication has shown an autoencoder can replace many of the traditional signal processing elements with a neural network, resulting in high quality, robust speech that surpasses existing analog and digital radio systems over a range of signal to noise ratios (SNRs). The encoder takes a vocoder feature set (short term spectrum, pitch, voicing), and produces discrete time, but continuously valued quadrature amplitude modulation (QAM) symbols. We use orthogo",
+   "date": "2026-12-23T00:43:39+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
     }
    }
   },
@@ -1147,6 +1446,52 @@
     "voice": {
      "score": 4,
      "why": "voice, tts"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.37858v1",
+   "title": "SIMAP: A Large-Scale Sample-Based Instrument Dataset",
+   "summary": "We introduce the SIMAP dataset, comprising 97,494 sample-based, MIDI-controlled instruments and labels, together with a Python synthesis interface for fast audio rendering. The instruments are sourced from the Musical Artifacts platform and processed through a series of filtering and deduplication steps. We provide train, validation, and test splits, along with three curated subsets covering General MIDI instruments, instruments with verified text labels, and world instruments, containing 4,212,",
+   "date": "2026-12-22T19:46:37+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "audio"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.37829v1",
+   "title": "Adapting Pretrained ASR Models for Brain-to-Text Decoding",
+   "summary": "Intracortical brain-computer interfaces that transcribe text from neural activity were first introduced by cascading a phoneme decoder with a language model converting phonemes to words. However, in the field of automatic speech recognition (ASR), many decoders transcribe audio using an end-to-end encoder-decoder architecture, in which the encoder produces flexible latent representations that the decoder converts into words. We introduce Whisper-NEURAL, which adapts Whisper, an encoder-decoder A",
+   "date": "2026-12-22T19:11:05+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 5,
+     "why": "speech, audio, asr, transcri"
     }
    }
   },
@@ -7342,103 +7687,103 @@
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 100,
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0",
    "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "arXiv speech": {
-   "ok": false,
-   "error": "HTTP Error 429: Unknown Error",
-   "last_success": null
+   "ok": true,
+   "count": 15,
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:24:03.968450+00:00"
+   "last_success": "2026-12-28T04:28:16.968473+00:00"
   }
  },
- "run": "2026-12-28T04:24:03.968450+00:00"
+ "run": "2026-12-28T04:28:16.968473+00:00"
 }
