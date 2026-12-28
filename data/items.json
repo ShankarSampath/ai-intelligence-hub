@@ -24,6 +24,29 @@
    }
   },
   {
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary": "",
+   "date": "2026-12-27T14:50:31+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
    "title": "crewAIInc/crewAI: 1.15.55",
    "summary": "What's Changed Features Add XLSXSearchTool for semantic search over Excel files Implement reasoning_effort for GPT-6 Luna when it uses tools Strengthen the standalone kickoff loop for agents Allow agents to read the files of an always-on skill Export spans with CrewAI's own OTLP encoder Replace the MCP SDK with CrewAI's own client Send older tool results as outlines the agent can reread Show how long a chat turn has been waiting in the TUI Bug Fixes Fix restored memory to retain its model Resolv",
@@ -47,6 +70,765 @@
    }
   },
   {
+   "url": "https://arxiv.org/abs/2612.41450v1",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+   "date": "2026-12-24T18:59:37+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41423v1",
+   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+   "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and aut",
+   "date": "2026-12-24T18:54:27+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41406v1",
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it ",
+   "date": "2026-12-24T18:43:14+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41397v1",
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together ",
+   "date": "2026-12-24T18:37:23+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 5,
+     "why": "agent, mcp, memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41344v1",
+   "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+   "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to unders",
+   "date": "2026-12-24T18:00:43+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 5,
+     "why": "eval, faithful, retrieval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41332v1",
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD ",
+   "date": "2026-12-24T17:55:10+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, tool use"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41323v1",
+   "title": "eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals",
+   "summary": "While clinical notes serve as a backbone for several research fields, access to large-scale real-world clinical text remains limited by privacy, governance, and data-quality challenges. We present eCREAM-medCorpus-v1.1, a large-scale dataset of de-identified emergency department clinical notes collected from five Italia hospitals, composed by 9.3 million free-text clinical notes and 293.6 million words. The resource is released1 under a Creative Common Attribution licence (CC-BY 4.0), and it is ",
+   "date": "2026-12-24T17:48:26+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41320v1",
+   "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+   "summary": "Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that previously worked. We study recovery from such states through Patch-Conditioned Regression Recovery (PCRR), where an agent must repair the introduced regression without undoing the",
+   "date": "2026-12-24T17:46:25+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41301v1",
+   "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+   "summary": "Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit. Three models solved 98.1-98.7% of the paired puzzles in a text interface and 47.3-71.0% in a screenshot interface. On 160 medium and hard puzzles, adding an accurate description to the first screenshot",
+   "date": "2026-12-24T17:33:01+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41238v1",
+   "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+   "summary": "Models that follow instructions in English often fail when a bilingual user mixes the same request with another language. A single score hides why. We present CS-IF, a benchmark of 5,977 conversations over ten language pairs, in which every code-switched (CS) conversation has an English twin with the same task and the same code-checked constraints. All 13 models we evaluate do worse under CS, by 24 to 56 percentage points. We split this loss into drift, replying in the wrong language, and parsin",
+   "date": "2026-12-24T16:44:47+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41229v1",
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predat",
+   "date": "2026-12-24T16:40:10+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41207v1",
+   "title": "Evolving Agent Expertise from Conversational Feedback",
+   "summary": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with no success oracle, and because each remark covers only a fragment of what a task requires, so a reusable lesson emerges only after many remarks are aggregated. It is mixed because a single remark may ",
+   "date": "2026-12-24T16:24:24+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41123v1",
+   "title": "Role-aware clinical question answering using Large Language Models in Intensive Care: Dataset Development and Experimental Evaluation",
+   "summary": "Background. Existing clinical question answering (QA) systems generally provide answers without considering the professional role of the user. In an intensive care unit (ICU), physicians, nurses, and medical students have different responsibilities. Therefore, the same clinical question may require a different answer for each role. Existing clinical QA datasets lack parallel role-specific answers, and previous studies using role prompting have reported mixed results. Methods. Questions were gene",
+   "date": "2026-12-24T15:27:54+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41090v1",
+   "title": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
+   "summary": "Artificial Intelligence (AI) systems increasingly support cognitive tasks, raising the challenge of designing systems that augment rather than replace human reasoning. We investigate this challenge by drawing on critical questions (CQs): cognitive tools from argumentation theory that support human reasoners by identifying potential weaknesses in arguments. Rather than producing judgments on users' behalf, our approach supports reflective reasoning by suggesting CQs while leaving the evaluation i",
+   "date": "2026-12-24T15:03:32+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41080v1",
+   "title": "Clarification Timing under a Fixed Search Budget",
+   "summary": "Top-leading solutions for deep search let an agent issue many searches on behalf of a user and return a grounded answer, and increasingly let it ask a clarifying question when a request admits several readings. The agent must then decide when to ask: before the first search, or after a round of exploration, on the presumption that what it finds will make the question better informed. Whether this presumption holds matters, because searches and user turns are both metered, and exploration draws o",
+   "date": "2026-12-24T14:51:07+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41077v1",
+   "title": "FactorLLM1.0 Technical Report",
+   "summary": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriented training data from three complementary sources: financial research reports, public factor libraries with operator documentation, and backtest-screened distillation from strong language models. We use supervised fine-tuning (SFT) to adapt Qwen3.8-27B. To evaluate both factor-mining knowledge and the quality of generate",
+   "date": "2026-12-24T14:48:38+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41075v1",
+   "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+   "summary": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains. Recent audits show that it often can, both from items derived from the deleted entry and from retained entries that support the same fact. Whether this residue calls fo",
+   "date": "2026-12-24T14:47:52+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41070v1",
+   "title": "Auditing the Evaluation of Sign Language Production with Known-Content Controls",
+   "summary": "Sign language is a dense temporal signal which carries meaning through the coordinated movement of hands, face and body. This makes the performance of sign language production (SLP) models difficult to evaluate. In the literature, it is typically measured in two ways: a distance between the generated motion and a reference sequence, and the ability of a sign language translation model to recover the intended sentence from the generated motion, known as back-translation. Both numbers are reported",
+   "date": "2026-12-24T14:44:50+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41057v1",
+   "title": "Nesterov Policy Optimization",
+   "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffe",
+   "date": "2026-12-24T14:32:00+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41016v1",
+   "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+   "summary": "Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to these changes insufficiently assessed. We introduce EvolvingResearch, a multi-turn benchmark that supports fair, turn-by-turn comparisons of deep research agents' ability to adapt to evolving user requirements across 4 scenarios motivated by real-world research needs. Building on DRACO tasks and their ",
+   "date": "2026-12-24T14:06:36+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41009v1",
+   "title": "Creating Music as a Go Player: a Process Reward Model of Music Generation",
+   "summary": "Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function temporal difference (TD) learning in computer Go (e.g., AlphaGo)--where dense intermediate values are de",
+   "date": "2026-12-24T13:59:19+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40984v1",
+   "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+   "summary": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present One",
+   "date": "2026-12-24T13:45:31+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 2,
+     "why": "audio"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40980v1",
+   "title": "SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models",
+   "summary": "State-space language models replace a growing KV cache with a fixed-size recurrent state, but this state can still become a substantial inference cost at scale. Recent state-pruning methods show that the recurrent state dimension can be reduced considerably while retaining useful model quality, making state pruning a direct lever for reducing inference cost. We study an orthogonal question: once a pruning mask and state budget are fixed, can the surviving states be re-optimized to im- prove accu",
+   "date": "2026-12-24T13:40:31+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40974v1",
+   "title": "BenBiasEval: A Multi-Task Benchmark for Evaluating Social Bias in Language Models in Bengali",
+   "summary": "We present BenBiasEval, a culturally grounded multi-task benchmark for social bias in Bengali language models. It comprises 12,000 prompts across four tasks: 9,000 natively authored Bengali question-answering prompts spanning 15 socially salient categories, and 3,000 English-to-Bengali translation prompts that probe honorific allocation, a bias channel English benchmarks have no equivalent for because Bengali marks deference obligatorily. We evaluate sixteen models and four prompt-based mitigati",
+   "date": "2026-12-24T13:37:02+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40952v1",
+   "title": "Omega Tide on Tranquillitatis II: Digit Recall Across 4,096 Tokens with 512 Bytes of State",
+   "summary": "We evaluate Omega Tide, a model built on Tranquillitatis II, on language prediction and delayed recall. Tide scored 2.2381 bits per byte on a shared panel of 192 documents and 2.3745 on a fresh sample of the same size. With 512 bytes of persistent state per language stream, it recovered the correct digit in 120 of 120 trials after a gap of 4,096 tokens. A separate bilingual test yielded 121 correct pairs in 128 histories. On LAMBADA, Tide completed only 27 of 3,849 targets without supplied candi",
+   "date": "2026-12-24T13:11:43+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40938v1",
+   "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
+   "summary": "DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implemen",
+   "date": "2026-12-24T12:59:47+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40924v1",
+   "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+   "summary": "Motivated by reports of tool-using agents acting without permission, we study why such failures can persist even when training rewards only compliant outcomes. In paired simulations where one record determines whether to act or seek approval, we prove that the violation rate on denied requests is at least the fraction of authorized requests completed successfully without checking. Yet a correct guess earns as much as a decision based on evidence, and rare denials give the agent few opportunities",
+   "date": "2026-12-24T12:45:23+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40836v1",
+   "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+   "summary": "Automatic verbalization of structured knowledge is a key task for making knowledge graphs accessible to non-expert users and supporting Retrieval-Augmented Generation systems. Although recent advances in Data-to-Text generation have improved multilingual coverage, little attention has been paid to potential biases in the verbalization of rare entities, frequently known as long-tail entities. In this work, we present the first systematic study of long-tail entities in Data-to-Text generation. We ",
+   "date": "2026-12-24T11:46:06+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "benchmark, retrieval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40806v1",
+   "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+   "summary": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three bandit settings with human reference. Across ten LLMs, we find that markedly great",
+   "date": "2026-12-24T11:23:54+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40712v1",
+   "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+   "summary": "Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even reverse which selection rule performs better, despite leaving the ranking unchanged. We analyze two representative selection rules, determinantal point processes (DPP) and maximal marginal relevance (MMR). DPP relies on score ratios while MMR relies on score differences, so a rank-preserving transformatio",
+   "date": "2026-12-24T10:10:16+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40708v1",
+   "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+   "summary": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our e",
+   "date": "2026-12-24T10:05:36+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40707v1",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reus",
+   "date": "2026-12-24T10:04:44+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40628v1",
+   "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+   "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-weight framework that generates synthetic EHR instructions and omission-focused ",
+   "date": "2026-12-24T09:04:12+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
    "title": "openai/openai-agents-python: v0.30.0",
    "summary": "0.30.0 (2026-12-24) Features configure the input format for initial guardrails ( #6951 ) ( f16f532 ) Bug Fixes allow input before a pending handoff on resume ( #6957 ) ( c5b16f3 ) allow RunState.add_input before a pending handoff ( #6962 ) ( f8bbbe9 ) avoid repeated output scans when restoring legacy RunState checkpoints ( #6917 ) ( e027576 ) compact only session history retained after appends ( #6984 ) ( 74e6551 ) deps-dev: bump coverage from 7.16.1 to 7.16.2 ( #6942 ) ( 126c124 ) deps: bump mc",
@@ -62,6 +844,167 @@
     "eval": {
      "score": 0,
      "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40543v1",
+   "title": "Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
+   "summary": "Human interaction is inherently streaming and always-on, yet most strong omnimodal models remain turn-based, and single-sequence streaming protocols interleave observations with reply tokens in ways that disrupt generation and shift the base output distribution. We present Tango-Realtime-36B and Tango-Realtime-Lite (9B), rapidly adapting turn-based backbones to full-duplex audiovisual interaction. Under shared parameters, our dual-branch protocol separates streaming decisions from continuous gen",
+   "date": "2026-12-24T08:04:20+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "audio"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40515v1",
+   "title": "From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
+   "summary": "When a verifier finds a numerical error in a report, it can flag the faulty claim, supply a value calculated from the sources, or do both. We use Double Ratchet to build reusable checks from errors in development drafts. On new reports, we hold the draft and sources fixed and vary the feedback a Qwen writing agent receives. Across twelve emissions reports, identifying the faulty entries and giving repair advice fixed none of the 35 numerical errors. Supplying calculated values alone fixed 33, an",
+   "date": "2026-12-24T07:48:44+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40484v1",
+   "title": "Obtaining objective labels and analysing annotator subjectivity by using a Rasch model for ordinal speech processing",
+   "summary": "In datasets for subjective tasks, disagreement between annotators is often accommodated by recording annotations from multiple annotators for each datapoint. However, it is more convenient to train and evaluate models against a scalar reference. In ordinal tasks, where outputs follow a monotonic order, the standard approach of computing the scalar reference as either the mean, median, or majority vote of the multiple annotations does not consider the differing bias between groups of annotators a",
+   "date": "2026-12-24T07:30:00+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40477v1",
+   "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
+   "summary": "Cross-layer mixed-precision quantization redistributes a fixed key-value (KV) cache budget across layers to mitigate performance losses from low-bit compression. Most existing methods prioritize layers by local reconstruction error or static estimates of layer sensitivity. In sparse mixture-of-experts (MoE) models, we find that layer groups with larger reductions in local KV error do not always yield larger end-to-end functional gains. Precision changes can also alter downstream expert selection",
+   "date": "2026-12-24T07:24:49+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40426v1",
+   "title": "Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network for Speech Emotion Recognition",
+   "summary": "Speech Emotion Recognition (SER) enables empathetic and context-aware human-computer interaction, yet accurate recognition remains difficult because emotional expression is subtle and varies across speakers and recording conditions. This paper proposes the Transformer-Enhanced Quantum-Inspired Small-World Deep Echo State Network (TE-QSW-Deep-ESN). A Transformer encoder first converts Mel-Frequency Cepstral Coefficient (MFCC) sequences into context-aware embeddings that capture long-range tempora",
+   "date": "2026-12-24T06:44:09+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40399v1",
+   "title": "A Survey on Knowledge Distillation of Vision-Language Models",
+   "summary": "Vision-language models (VLMs) achieve strong multimodal performance but remain expensive to deploy. Knowledge distillation (KD) is an effective approach for compressing these models and transferring their capabilities to more efficient student models. While KD for large language models (LLMs) is already well surveyed, no existing work provides systematic coverage of KD for VLMs, where the addition of a visual modality introduces challenges that text-only distillation does not face. This paper pr",
+   "date": "2026-12-24T06:14:40+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40388v1",
+   "title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+   "summary": "The Central Dogma of molecular biology -- governing how genetic information flows across DNA, RNA, and protein and how these molecules work together in complexes -- underpins modern biology and medicine, from mRNA therapeutics and genome editors to engineered proteins. Yet it remains unclear whether AI agents can carry out real biomolecular research and design across these modalities, because existing benchmarks focus largely on static questions, general science, single-domain protein tasks, or ",
+   "date": "2026-12-24T05:59:50+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
     },
     "voice": {
      "score": 0,
@@ -139,6 +1082,52 @@
    }
   },
   {
+   "url": "https://openai.com/index/animating-worlds",
+   "title": "Animating worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "date": "2026-12-23T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "A Sonnet for Another Machine",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "date": "2026-12-23T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
    "title": "livekit/agents: livekit-agents@1.9.7",
    "summary": "New providers and models PolyAI Dialog-RSN-1 : New livekit-plugins-polyai plugin adds realtime voice conversations with knowledge topics and tool calling. VLM Run : Adds realtime vision through vlmrun.LLM , including google/gemma4-e2b-it:realtime and geopavlakos/hamer , and gateway chat completions through openai.LLM.with_vlmrun() , defaulting to qwen/qwen4-35b-a3b . Gradium full-duplex TTS : New gradium.FullDuplexTTS voices two or three speakers in one stream with tags, and supports expressive ",
@@ -158,6 +1147,29 @@
     "voice": {
      "score": 4,
      "why": "voice, tts"
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "date": "2026-12-22T19:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
     }
    }
   },
@@ -231,6 +1243,52 @@
    }
   },
   {
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
+   "date": "2026-12-22T14:02:46+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "title": "An update on OpenAI\u2019s approach to safety cases",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "date": "2026-12-22T12:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
    "title": "anthropics/claude-code: v2.1.355",
    "summary": "What's changed Bug fixes and reliability improvements",
@@ -238,6 +1296,29 @@
    "source": "anthropics/claude-code",
    "company": "anthropics",
    "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "title": "Opening an OpenAI Office in Canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "date": "2026-12-22T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
    "roles": {
     "agent": {
      "score": 0,
@@ -300,6 +1381,75 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "summary": "",
+   "date": "2026-12-21T18:12:39+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "summary": "",
+   "date": "2026-12-21T17:08:49+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/voyager",
+   "title": "Introducing OpenAI Voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "date": "2026-12-21T14:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
    "title": "modelcontextprotocol/python-sdk: v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
    "summary": "\u26a1 Bounded JSON decoding, elicitation lists, and Rich logging mcp 2.4.1 tightens request parsing and logging bounds on the 2.x line and refreshes the getting-started documentation. pip install --upgrade mcp==2.4.1 Decode 2026-07-28 Streamable HTTP bodies with pydantic_core.from_json() ( #4170 ). Modern Streamable HTTP request decoding now matches the legacy transport by using pydantic_core.from_json() instead of json.loads() , rejecting overly nested JSON before Pydantic model validation runs whi",
@@ -311,6 +1461,98 @@
     "agent": {
      "score": 2,
      "why": "mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "date": "2026-12-21T06:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/next-generation-game-development",
+   "title": "The next generation of game development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "date": "2026-12-21T05:44:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "date": "2026-12-21T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "date": "2026-12-21T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
     },
     "eval": {
      "score": 0,
@@ -645,6 +1887,75 @@
    }
   },
   {
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "date": "2026-12-18T11:30:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "date": "2026-12-18T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "date": "2026-12-18T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
    "title": "pipecat-ai/pipecat: v1.19.0",
    "summary": "Added Added an encoding argument to GoogleSTTService for input audio that isn't LINEAR16 , such as MULAW or ALAW telephony audio, so it can go to Google without converting it to PCM first. (PR #3810 ) Added LiveKitParams.room_options , the rtc.RoomOptions the LiveKit transport connects to the room with. Its rtc_config sets the ICE transport type and ICE servers, for example to use only a TURN relay. (PR #5833 ) Added skip_if_running to BaseObject._register_event_handler() . A call of an event re",
@@ -664,6 +1975,121 @@
     "voice": {
      "score": 2,
      "why": "audio"
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "date": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "title": "Market beyond your means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "date": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "date": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "title": "From better models to faster inference with Etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "date": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "summary": "",
+   "date": "2026-12-18T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
     }
    }
   },
@@ -737,6 +2163,29 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "summary": "",
+   "date": "2026-12-17T19:24:18+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
    "title": "anthropics/claude-code: v2.1.352",
    "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and",
@@ -748,6 +2197,144 @@
     "agent": {
      "score": 2,
      "why": "mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "summary": "",
+   "date": "2026-12-17T17:52:43+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work \u2014 building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [\u2026]",
+   "date": "2026-12-17T17:00:35+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/global-post-election-report",
+   "title": "Global post-election report",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "date": "2026-12-17T17:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "title": "PerfectTed is making AI everyone\u2019s advantage",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "date": "2026-12-17T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "summary": "",
+   "date": "2026-12-17T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/smolswarm",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "summary": "",
+   "date": "2026-12-17T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
     },
     "eval": {
      "score": 0,
@@ -802,6 +2389,29 @@
     "voice": {
      "score": 4,
      "why": "tts, turn-taking"
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "",
+   "date": "2026-12-16T20:03:38+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
     }
    }
   },
@@ -921,6 +2531,29 @@
    }
   },
   {
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "",
+   "date": "2026-12-16T16:00:35+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298",
    "title": "UKGovernmentBEIS/inspect_ai: v0.3.298",
    "summary": "0.3.298 (2026-12-16) Security Hugging Face eval.yaml tasks accept only plain data arguments for their solvers and scorers ( #7334 ) ( 4bfd494 ) npm publish refuses extra or misplaced tarball members and always uses the npm registry ( #7369 ) ( 1945faf ) Features eval-set: external runners can use eval_set's completion verdicts ( #6460 ) ( 631cf46 ) eval-set: keep an explicit ACP transport in selection mode ( #6462 ) ( 935d18c ) hooks: on_model_usage tells a hook which ModelEvent its usage belong",
@@ -936,6 +2569,167 @@
     "eval": {
      "score": 2,
      "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "title": "Hugging Face Memo Series",
+   "summary": "",
+   "date": "2026-12-16T12:20:44+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "date": "2026-12-16T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "date": "2026-12-16T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "summary": "",
+   "date": "2026-12-16T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "summary": "",
+   "date": "2026-12-15T18:01:30+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "title": "The judgement bubble",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "date": "2026-12-15T18:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "judge"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "title": "Dynamic Weird Machine Programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "date": "2026-12-15T18:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
     },
     "voice": {
      "score": 0,
@@ -967,6 +2761,144 @@
    }
   },
   {
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "",
+   "date": "2026-12-15T17:53:30+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "summary": "",
+   "date": "2026-12-15T15:47:52+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "summary": "",
+   "date": "2026-12-15T15:13:08+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "summary": "",
+   "date": "2026-12-15T09:55:26+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT\u20116.1 Sol and the Codex SDK, Meesho\u2019s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "date": "2026-12-15T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "date": "2026-12-15T06:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.3",
    "title": "Arize-ai/phoenix: arize-phoenix-sqlean: v0.2.3",
    "summary": "0.2.3 (2026-12-15) Bug Fixes phoenix-sqlean: bump bundled SQLite to 3.55.0 ( #18747 ) ( b82b40b )",
@@ -986,6 +2918,52 @@
     "voice": {
      "score": 0,
      "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "summary": "",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/phonon-small",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "summary": "",
+   "date": "2026-12-15T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
     }
    }
   },
@@ -1174,6 +3152,29 @@
    }
   },
   {
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "date": "2026-12-14T20:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
    "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.7",
    "summary": "OpenAI Agents SDK for Python v1.0.0-alpha.7 Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs. Upgrading from alpha.6 ? A command retry can ask for approval again. The SDK can reject a successful MCP response before your transform runs. If you run the POSIX gateway, check where you installed the SDK. Upgrading ",
@@ -1185,6 +3186,98 @@
     "agent": {
      "score": 4,
      "why": "agent, mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/meet-skydive",
+   "title": "Meet Skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "date": "2026-12-14T18:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "voice"
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "title": "Is insurance the answer?",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "date": "2026-12-14T18:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+   "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+   "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool\u2019s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense ",
+   "date": "2026-12-14T17:01:03+00:00",
+   "source": "Microsoft Research",
+   "company": "Microsoft",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "summary": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production \u2014 from transparent research copilots [\u2026]",
+   "date": "2026-12-14T17:00:57+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
     },
     "eval": {
      "score": 0,
@@ -1289,6 +3382,98 @@
    }
   },
   {
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "date": "2026-12-14T12:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "date": "2026-12-14T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "date": "2026-12-14T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "title": "How teams across MIXI build software with Codex",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "date": "2026-12-14T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
    "title": "promptfoo/promptfoo: 0.128.0",
    "summary": "0.128.0 (2026-12-13) \u26a0 BREAKING CHANGES deps: make OpenCode and Docker npm opt-in and harden builds ( #13102 ) Features cli: support ModelAudit 0.3.0 and SARIF baselines ( #13194 ) ( 545ef0e ) examples: add FLUX 3.1 image and video evals ( #13134 ) ( efe1ca7 ) examples: evaluate Qwen Audio 3.1 speech models ( #13138 ) ( 2c90c72 ) plugins: ship the AI agent plugin with the npm package ( #13107 ) ( ed2ee43 ) providers: add Claude Managed Agents workflows ( #11550 ) ( b2c8bba ) providers: add Fish ",
@@ -1335,6 +3520,29 @@
    }
   },
   {
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "Introducing GPT\u20116.3 Astra",
+   "summary": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
+   "date": "2026-12-11T19:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
    "title": "crewAIInc/crewAI: 1.15.52",
    "summary": "What's Changed Features Add native async execution to JevDecisionTool Wire notebooks into rag data type discovery Graduate conversational agents and agent projects from experimental Add decision predicate guardrail Add deterministic comparison of persisted flow states Add crewai flow states to list a flow's persisted states Add Jev Score questions Add confidence-aware route selector for Jev Choice results Add hosted tool search with async tool execution on Responses Add read-only inspection of a",
@@ -1350,6 +3558,121 @@
     "eval": {
      "score": 2,
      "why": "rag"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "date": "2026-12-11T14:59:34+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+   "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+   "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to reaching billions of people. This year at NeurIPS, Microsoft researchers and their collaborators are sharing work spanning frontier AI capabilities, foundational research, efficie",
+   "date": "2026-12-11T02:00:19+00:00",
+   "source": "Microsoft Research",
+   "company": "Microsoft",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "date": "2026-12-11T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "summary": "",
+   "date": "2026-12-11T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "summary": "",
+   "date": "2026-12-11T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
     },
     "voice": {
      "score": 0,
@@ -1381,6 +3704,259 @@
    }
   },
   {
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "",
+   "date": "2026-12-10T17:06:40+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "audio, transcri"
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "title": "Investing in San Francisco",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "date": "2026-12-10T15:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "title": "Honoring human rights defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "date": "2026-12-10T14:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "date": "2026-12-10T13:59:25+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/policies/au-privacy-information",
+   "title": "Additional privacy information for Australian users",
+   "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
+   "date": "2026-12-10T12:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "summary": "",
+   "date": "2026-12-10T09:18:08+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, transcri"
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "title": "Reconstructing molecular structures with AI",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "date": "2026-12-10T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "title": "Firmware Vulnerability Research With Codex",
+   "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they\u2019re authorized to test.",
+   "date": "2026-12-10T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "trace"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "title": "Phonon TTS now speaks 15 languages",
+   "summary": "",
+   "date": "2026-12-10T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "tts"
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/color-speech",
+   "title": "Accelerating Color\u2019s beta development with open models",
+   "summary": "",
+   "date": "2026-12-10T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
+   "summary": "",
+   "date": "2026-12-10T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297",
    "title": "UKGovernmentBEIS/inspect_ai: v0.3.297",
    "summary": "0.3.297 (2026-12-09) Breaking Changes dataset: datasets that rely on the default FieldSpec to read sandbox , files , or setup must now map those fields explicitly, and datasets read with a FieldSpec or a Hugging Face eval.yaml can no longer reference input media files outside the dataset's directory. An eval whose model base URL has a credential-named query parameter (such as ?api-key=... ) can no longer be retried from its log with eval_retry() when the retry creates that model from the log: th",
@@ -1396,6 +3972,29 @@
     "eval": {
      "score": 2,
      "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "summary": "",
+   "date": "2026-12-09T19:14:53+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
     },
     "voice": {
      "score": 0,
@@ -1427,6 +4026,75 @@
    }
   },
   {
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "date": "2026-12-09T18:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "date": "2026-12-09T16:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "title": "How much water and electricity does AI use?",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "date": "2026-12-09T09:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
    "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.6",
    "summary": "Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance. Upgrading Breaking change in v1. Alpha.5 limited each run to 10 model calls by default. Alpha.6 has no default limit ( max_turns=None ). A tool or handoff loop can keep running and adding to your costs. Classic still default",
@@ -1442,6 +4110,29 @@
     "eval": {
      "score": 0,
      "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/recall-eval",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "summary": "",
+   "date": "2026-12-09T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
     },
     "voice": {
      "score": 0,
@@ -1496,6 +4187,213 @@
    }
   },
   {
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "date": "2026-12-08T18:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "summary": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [\u2026]",
+   "date": "2026-12-08T16:12:03+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "title": "Introducing Gemini Helium",
+   "summary": "",
+   "date": "2026-12-08T14:20:38+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "summary": "",
+   "date": "2026-12-08T14:20:38+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "date": "2026-12-08T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
+   "date": "2026-12-08T05:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "title": "Post-quantum SSH on the Hub",
+   "summary": "",
+   "date": "2026-12-08T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "title": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
+   "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [\u2026]",
+   "date": "2026-12-07T23:05:46+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [\u2026]",
+   "date": "2026-12-07T22:09:17+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
    "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.5",
    "summary": "OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=\"all\" on Sandbox when you create or restore a session. The default, \"core\" , still limits which variables commands inherit. Use \"all\" only if commands the model runs may read the executor's tool credentials. The SDK excludes reserved SDK and runtime variables. Stdio MCP servers use separate environment settings. Highlights Pass a Pydantic model as outp",
@@ -1519,6 +4417,29 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "Harness Adapters for All, Now!",
+   "summary": "",
+   "date": "2026-12-07T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/livekit/agents/releases/tag/longc%2Fdelegation-e2e-m3",
    "title": "livekit/agents: longc/delegation-e2e-m3",
    "summary": "tests: the Getaway traveler hears of a booking told without its name",
@@ -1530,6 +4451,29 @@
     "agent": {
      "score": 2,
      "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+   "date": "2026-12-05T09:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
     },
     "eval": {
      "score": 0,
@@ -1634,6 +4578,29 @@
    }
   },
   {
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "Expanding AI access for California\u2019s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "date": "2026-12-04T16:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
    "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.4",
    "summary": "OpenAI Agents SDK v1.0.0-alpha.4 Custom instructions now replace the Codex base prompt when supplied to Agent . When you omit instructions, the default prompt stays in place. Set instructions_mode=\"codex\" to append your instructions to the base prompt as in alpha.3. Highlights Validate final answers against JSON Schema before returning them to callers. Apply tool policies and defer individual function definitions. Let Codex recover from invalid arguments in the same turn for decorated functions ",
@@ -1645,6 +4612,98 @@
     "agent": {
      "score": 2,
      "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "date": "2026-12-04T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/qwen4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "summary": "",
+   "date": "2026-12-04T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
+   "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches \u2014 he sees one thing. \u201cI see a single unit of computing,\u201d he said Thursday in a spotlight session at GTC Washington, [\u2026]",
+   "date": "2026-12-03T23:53:06+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [\u2026]",
+   "date": "2026-12-03T23:41:53+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
     },
     "eval": {
      "score": 0,
@@ -1680,6 +4739,121 @@
    }
   },
   {
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "summary": "Accelerated computing is helping close the gap between today\u2019s quantum processors and machines that can solve some of science\u2019s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, [\u2026]",
+   "date": "2026-12-03T17:43:50+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA\u2019s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences [\u2026]",
+   "date": "2026-12-03T16:00:33+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+   "date": "2026-12-03T14:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "title": "How we measure alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "date": "2026-12-03T12:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm\u2019s prior work while keeping legal judgment in their hands.",
+   "date": "2026-12-03T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
    "title": "promptfoo/promptfoo: 0.127.0",
    "summary": "0.127.0 (2026-12-02) \u26a0 BREAKING CHANGES deps: update proxy-agent and reject FTP-hosted PAC ( #12614 ) deps: Promptfoo requires Node.js ^22.22.2, ^24.15.0 or >=26. Features providers: add portable Bedrock Converse schemas ( #11825 ) ( a931683 ) providers: add portable Gemini config schemas ( #11824 ) ( 07a2023 ) providers: expose LiteLLM config schemas ( #12613 ) ( 018fc35 ) providers: expose Vertex Responses config schemas ( #12643 ) ( 44770eb ) providers: support config.model for Vertex Respons",
@@ -1691,6 +4865,75 @@
     "agent": {
      "score": 2,
      "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "title": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mission\u2019s First Year",
+   "summary": "In just one year, the U.S. Department of Energy (DOE)\u2019s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Dar\u00edo Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis [\u2026]",
+   "date": "2026-12-02T21:58:18+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "title": "The demand for frontier intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "date": "2026-12-02T20:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+   "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "date": "2026-12-02T20:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
     },
     "eval": {
      "score": 0,
@@ -1726,6 +4969,29 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "summary": "",
+   "date": "2026-12-02T15:06:47+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
    "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.3",
    "summary": "OpenAI Agents SDK v1.0.0-alpha.3 Build agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your application supplies tools, access checks, approvals, and storage. What's changed from openai_agents import Agent, Runner now selects Codex. The wheel includes the compiled engine. Existing Python workflows can use openai_agents.classic , including Voice and Python model adapters. Use openai_agents.realtime for speech-to-speech ap",
@@ -1749,6 +5015,190 @@
    }
   },
   {
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
+   "date": "2026-12-02T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "title": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+   "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. \u201cWe have to actually [\u2026]",
+   "date": "2026-12-02T01:19:00+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "date": "2026-12-02T01:05:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "red team"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "title": "Momentic builds software tests that adapt as products change",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic\u2019s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "Bringing dots to more people in ChatGPT",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "summary": "",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "voice, asr"
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "title": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019",
+   "summary": "\u201cWe\u2019re going through a fundamental shift in developing and building software,\u201d said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, \u201cdevelopers were programming logic and instructions into computers,\u201d she said, \u201cand now we have software that reasons and [\u2026]",
+   "date": "2026-12-01T23:13:57+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294",
    "title": "UKGovernmentBEIS/inspect_ai: v0.3.294",
    "summary": "0.3.294 (2026-12-01) Features sentinel: a sentinel inside Inspect records when each check ran and how long it took ( #6859 ) ( 327f1bb ) sentinel: a sentinel sidecar's times, unjudged stages and totals are in the eval log ( #6881 ) ( f1de9ca ) Bug Fixes inspect ctl config --max-connections reaches models that start generating after the retune ( #6874 ) ( 2827765 ) multi-epoch eval no longer aborts when a metric rejects partial epochs during progress or cancellation ( #6873 ) ( 696ee53 ) retry Gi",
@@ -1764,6 +5214,52 @@
     "eval": {
      "score": 2,
      "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "title": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "summary": "Putting agents to work requires secure, trusted infrastructure \u2014 and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company\u2019s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. \u201cAgents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,\u201d [\u2026]",
+   "date": "2026-12-01T22:23:50+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA\u2019s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in [\u2026]",
+   "date": "2026-12-01T22:12:59+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
     },
     "voice": {
      "score": 0,
@@ -1818,6 +5314,98 @@
    }
   },
   {
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers\u2019 access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA\u2019s latest infrastructure through the AWS services and [\u2026]",
+   "date": "2026-12-01T18:00:22+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "summary": "",
+   "date": "2026-12-01T17:01:46+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "date": "2026-12-01T16:58:29+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "date": "2026-12-01T16:30:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293",
    "title": "UKGovernmentBEIS/inspect_ai: v0.3.293",
    "summary": "0.3.293 (2026-12-01) Breaking Changes score(action=\"append\") now raises ValueError when epochs_reducer differs in name or parameters from the reducers recorded for existing scores (mean if none was recorded). The order must also match. Omit epochs_reducer to use the log's reduction, or use action=\"overwrite\" with all the scorers whose results you want to keep. a None value under a dictionary score key is no longer counted as 0 by per-key metrics ( metrics={\"key\": [...]} ) or by the max , mode , ",
@@ -1825,6 +5413,144 @@
    "source": "UKGovernmentBEIS/inspect_ai",
    "company": "UKGovernmentBEIS",
    "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets [\u2026]",
+   "date": "2026-12-01T10:00:52+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [\u2026]",
+   "date": "2026-12-01T10:00:47+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+   "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+   "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It\u2019s being developed [\u2026]",
+   "date": "2026-12-01T10:00:31+00:00",
+   "source": "NVIDIA",
+   "company": "NVIDIA",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "summary": "",
+   "date": "2026-11-30T22:15:02+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "summary": "When AI \u201cforgets,\u201d is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
+   "date": "2026-11-30T17:00:54+00:00",
+   "source": "Microsoft Research",
+   "company": "Microsoft",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "summary": "",
+   "date": "2026-11-30T15:10:01+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
    "roles": {
     "agent": {
      "score": 0,
@@ -1864,6 +5590,190 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "title": "Edge AI in wonderland",
+   "summary": "",
+   "date": "2026-11-30T11:16:32+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+   "date": "2026-11-30T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "title": "People must remain in control of the future",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "date": "2026-11-30T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "date": "2026-11-30T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "title": "Evaluating agents entirely on the Hub",
+   "summary": "",
+   "date": "2026-11-28T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "summary": "",
+   "date": "2026-11-27T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "summary": "",
+   "date": "2026-11-26T11:37:17+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/training-swarms",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "summary": "",
+   "date": "2026-11-26T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6",
    "title": "confident-ai/deepeval: python-v4.3.6",
    "summary": "new release",
@@ -1871,6 +5781,98 @@
    "source": "confident-ai/deepeval",
    "company": "confident-ai",
    "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "summary": "",
+   "date": "2026-11-25T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "date": "2026-11-24T13:07:53+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+   "date": "2026-11-24T13:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "title": "Searching for distant planets with Astra",
+   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes.",
+   "date": "2026-11-24T11:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
    "roles": {
     "agent": {
      "score": 0,
@@ -1910,6 +5912,98 @@
    }
   },
   {
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "summary": "",
+   "date": "2026-11-24T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+   "date": "2026-11-24T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "How Intentful uses dots to make more time for growth",
+   "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "date": "2026-11-24T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-shirudo",
+   "title": "OpenAI and Cisco introduce Shirudo",
+   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+   "date": "2026-11-23T21:20:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.292",
    "title": "UKGovernmentBEIS/inspect_ai: v0.3.292",
    "summary": "0.3.292 (2026-11-23) Breaking Changes exclude_samples() and zero_samples() now return None , and DispositionResult is no longer exported. Read the affected samples and scores from the log instead of result.applied or result.unchanged . inspect log exclude and inspect log zero no longer accept --json and print a summary instead of per-sample lines; update scripts to read the log or the summary. sandbox providers' task_init , task_init_environment and task_cleanup now run in the launch directory i",
@@ -1917,6 +6011,397 @@
    "source": "UKGovernmentBEIS/inspect_ai",
    "company": "UKGovernmentBEIS",
    "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "date": "2026-11-23T16:59:40+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+   "title": "Connected intelligence for in-house legal",
+   "summary": "Watch OpenAI\u2019s Stacey Wang and Craig Bruney, Mary O\u2019Carroll of LECG, and Cooley\u2019s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+   "date": "2026-11-23T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+   "title": "Richpanel helps companies automate 50% of support in 30 days",
+   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+   "date": "2026-11-23T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "title": "How to build and maintain an agentic evaluation",
+   "summary": "",
+   "date": "2026-11-23T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/perplexity-and-intelligence",
+   "title": "Perplexity and Intelligence",
+   "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+   "date": "2026-11-22T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/combatting-adversarial-distillation",
+   "title": "Combatting adversarial distillation",
+   "summary": "OpenAI\u2019s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+   "date": "2026-11-20T10:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/hebbia",
+   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+   "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+   "date": "2026-11-20T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-medchembench",
+   "title": "Can AI help scientists identify promising drug candidates?",
+   "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+   "date": "2026-11-20T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "summary": "",
+   "date": "2026-11-20T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "summary": "",
+   "date": "2026-11-20T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "title": "How OpenAI\u2019s Performance Factory keeps ChatGPT fast",
+   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+   "date": "2026-11-19T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+   "title": "Get started with Daybreak Blue",
+   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+   "date": "2026-11-19T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/learn/pr-scans-demo",
+   "title": "See PR scans in action",
+   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+   "date": "2026-11-19T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "title": "Explore the Codex Security Plugin",
+   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+   "date": "2026-11-19T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/learn/deploying-daybreak-red",
+   "title": "Deploying Daybreak Red",
+   "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+   "date": "2026-11-19T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "title": "Introducing Gemini 4 Neon",
+   "summary": "",
+   "date": "2026-11-18T21:35:43+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "summary": "",
+   "date": "2026-11-18T21:35:43+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
    "roles": {
     "agent": {
      "score": 0,
@@ -1956,6 +6441,29 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "summary": "",
+   "date": "2026-11-18T19:54:56+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3",
    "title": "promptfoo/promptfoo: code-scan-action: 0.2.3",
    "summary": "0.2.3 (2026-11-18) Changes Full-repository scans use the patched filesystem MCP server 2.3.0 and can share eligible committed text files from the compared revision with the hosted scanner. Working-tree changes and untracked files stay outside that snapshot. Set diffsOnly: true in the scan configuration to share only the Git diff. The action runs the scanner with its bundled Node.js 24 runtime. #12185 After each scan, the action removes its temporary Promptfoo CLI installation, including when the",
@@ -1979,6 +6487,259 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+   "title": "Why your fine-tuning job takes longer than the FLOPs say",
+   "summary": "",
+   "date": "2026-11-18T18:53:43+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "title": "Genie 4 is now available",
+   "summary": "",
+   "date": "2026-11-18T18:13:42+00:00",
+   "source": "Google DeepMind",
+   "company": "Google DeepMind",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/the-silent-consensus",
+   "title": "The silent consensus",
+   "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
+   "date": "2026-11-18T10:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/sumitomo-life",
+   "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
+   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+   "date": "2026-11-18T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+   "title": "Research acceleration: The jagged frontier",
+   "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+   "date": "2026-11-18T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/inside-the-codex-sandbox",
+   "title": "Inside the Codex sandbox",
+   "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
+   "date": "2026-11-18T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/managing-frontier-ai-risk",
+   "title": "Managing frontier AI risk: From training to deployment",
+   "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
+   "date": "2026-11-18T06:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+   "title": "Advancing chip design with OpenAI models",
+   "summary": "OpenAI models optimized circuits used in Jalape\u00f1o silicon and improved RISC\u2011V core designs, showing progress in AI-assisted chip design with GPT\u20116 Astra.",
+   "date": "2026-11-18T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro\u2019s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+   "date": "2026-11-18T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/moe-expert-streaming",
+   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "summary": "",
+   "date": "2026-11-18T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/rumble-2-flash",
+   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "summary": "",
+   "date": "2026-11-18T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291",
    "title": "UKGovernmentBEIS/inspect_ai: v0.3.291",
    "summary": "0.3.291 (2026-11-17) Features count samples of a finished log as failures with an empty-attempt run and inspect log zero ( #6579 ) ( 7e056a2 ) eval-set selection workers can run their tasks with empty_attempt() for zero_samples() ( #6605 ) ( 2dada81 ) exclude samples of a finished log from its metrics, from Python or inspect log exclude ( #6543 ) ( dcb464f ) hf: option to ignore a model repository's generation config, and record template and generation settings in the log ( #6610 ) ( 33308b0 ) i",
@@ -1994,6 +6755,466 @@
     "eval": {
      "score": 2,
      "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "title": "Introducing GPT-6.2 Astra and Sol",
+   "summary": "Introducing GPT\u20116.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+   "date": "2026-11-17T17:45:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
+   "title": "Can AI help build a healthier future?",
+   "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more. The post Can AI help build a healthier future? appeared first on Microsoft Research .",
+   "date": "2026-11-17T16:52:17+00:00",
+   "source": "Microsoft Research",
+   "company": "Microsoft",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+   "title": "Introducing ChatGPT for Sales",
+   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
+   "date": "2026-11-17T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+   "title": "Strengthening NATO and allied cyber defenses with AI",
+   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
+   "date": "2026-11-17T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/astra-law-6-2",
+   "title": "Astra for Law leads in legal intelligence",
+   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+   "date": "2026-11-17T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-openai-for-chile",
+   "title": "Introducing OpenAI for Chile",
+   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+   "date": "2026-11-17T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+   "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+   "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It\u2019s a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. The post TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient appeared first on Microsoft Research .",
+   "date": "2026-11-16T17:01:35+00:00",
+   "source": "Microsoft Research",
+   "company": "Microsoft",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+   "title": "Broadening access to AI for scientists",
+   "summary": "We\u2019re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
+   "date": "2026-11-16T17:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/strengthening-online-child-safety",
+   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+   "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
+   "date": "2026-11-16T17:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/science-at-the-frontier",
+   "title": "Science at the Frontier: How scientists use ChatGPT",
+   "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
+   "date": "2026-11-16T12:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/revolut",
+   "title": "How Revolut raises ambition without lowering the bar",
+   "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30\u201360%, scale financial crime investigations, and innovate without compromising security.",
+   "date": "2026-11-16T09:30:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/lvmh-media-division-partnership",
+   "title": "LVMH\u2019s Media Division announces strategic partnership with OpenAI",
+   "summary": "LVMH\u2019s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
+   "date": "2026-11-16T09:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+   "title": "Our first phase of embedded assessments",
+   "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
+   "date": "2026-11-16T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+   "title": "Advancing computer-use agents for healthcare teams",
+   "summary": "",
+   "date": "2026-11-16T06:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+   "title": "More ways to move care forward with ChatGPT for Healthcare",
+   "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+   "date": "2026-11-16T06:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/the-kings-trust-and-openai",
+   "title": "The King\u2019s Trust and OpenAI launch \u00a31m partnership",
+   "summary": "The King\u2019s Trust and OpenAI launch a \u00a31m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
+   "date": "2026-11-16T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+   "title": "At Holiday Extras, dots get to work before anyone asks",
+   "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
+   "date": "2026-11-16T00:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/openrouter",
+   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+   "summary": "",
+   "date": "2026-11-16T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+   "title": "A step toward defining the Standard Model on a lattice",
+   "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
+   "date": "2026-11-15T22:00:01+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/index/our-new-blog-for-science",
+   "title": "Our new blog for science",
+   "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+   "date": "2026-11-15T22:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
     },
     "voice": {
      "score": 0,
@@ -2069,109 +7290,155 @@
      "why": ""
     }
    }
+  },
+  {
+   "url": "https://openai.com/index/introducing-chatgpt-wallet",
+   "title": "Introducing ChatGPT Wallet",
+   "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+   "date": "2026-11-13T15:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://openai.com/business/customer-stories/shield",
+   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+   "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
+   "date": "2026-11-13T08:00:00+00:00",
+   "source": "OpenAI",
+   "company": "OpenAI",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
   }
  ],
  "status": {
   "OpenAI": {
-   "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
-   "last_success": null
+   "ok": true,
+   "count": 1492,
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "Google DeepMind": {
-   "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
-   "last_success": null
+   "ok": true,
+   "count": 100,
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "Hugging Face": {
-   "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
-   "last_success": null
+   "ok": true,
+   "count": 100,
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "Microsoft Research": {
-   "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
-   "last_success": null
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "NVIDIA": {
-   "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
-   "last_success": null
+   "ok": true,
+   "count": 18,
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "arXiv agents and evals": {
-   "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
-   "last_success": null
+   "ok": true,
+   "count": 40,
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "arXiv speech": {
    "ok": false,
-   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "error": "HTTP Error 429: Unknown Error",
    "last_success": null
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T04:10:12.115955+00:00"
+   "last_success": "2026-12-28T04:24:03.968450+00:00"
   }
  },
- "run": "2026-12-28T04:10:12.115955+00:00"
+ "run": "2026-12-28T04:24:03.968450+00:00"
 }
