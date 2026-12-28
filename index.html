@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Intelligence Hub</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f8fa;--card:#fff;--ink:#17202e;--mut:#5b6678;--line:#d9dee7;--acc:#2f55c7}
+@media(prefers-color-scheme:dark){:root{--bg:#141922;--card:#1c232f;--ink:#e6eaf2;--mut:#9aa5b8;--line:#303a4b;--acc:#8ea9ff}}
+body{margin:0 auto;max-width:860px;padding:16px;background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--acc)}button,select,input{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:5px 9px}
+[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}nav,#filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+article{border-top:1px solid var(--line);padding:12px 0}article h3{margin:0;font-size:16px}small{color:var(--mut)}.read h3{opacity:.55}
+</style>
+<h1>AI Intelligence Hub</h1><small id="stamp">Loading…</small>
+<nav id="tabs"></nav>
+<div id="filters"><input id="q" type="search" placeholder="Search"><select id="days"><option value="1">Last 24 hours</option><option value="7" selected>Last 7 days</option><option value="45">Last 45 days</option></select><select id="co"><option value="">All companies</option></select><select id="role"><option value="">Any relevance</option><option value="agent">Agent engineering</option><option value="eval">Evaluation</option><option value="voice">Voice AI</option></select></div>
+<main id="out"></main>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const load=k=>{try{return JSON.parse(localStorage[k])}catch{return{}}},save=(k,v)=>{try{localStorage[k]=JSON.stringify(v)}catch{}};
+const read=load("read"),saved=load("saved"),TABS={today:"Today",models:"Models and companies",agents:"Agents",evals:"Evaluation",voice:"Voice",research:"Research",saved:"Saved",plan:"60 minutes",build:"Build",status:"Sources"};
+let db={items:[],status:{}},tab="today";
+const when=d=>d?new Date(d).toLocaleString():"never";
+const age=i=>(Date.now()-new Date(i.date))/864e5;
+const total=i=>Math.max(...Object.values(i.roles).map(r=>r.score));
+const card=i=>`<article class="${read[i.url]?"read":""}"><h3><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></h3>
+<small>${esc(i.source)}, ${when(i.date)}${age(i)>7?" (older background)":""}</small><div>${esc(i.summary.slice(0,260))}</div>
+<small>${Object.entries(i.roles).map(([k,r])=>`${k} ${r.score}/5${r.why?` (${esc(r.why)})`:""}`).join("; ")}</small><br>
+<button data-r="${esc(i.url)}" aria-pressed="${!!read[i.url]}">Read</button> <button data-s="${esc(i.url)}" aria-pressed="${!!saved[i.url]}">Save</button></article>`;
+const PLAN=[[10,"Today's AI news",i=>i.section==="models"],[15,"Models and agents",i=>["models","agents"].includes(i.section)],[15,"Evaluation research and tools",i=>i.section==="evals"||i.roles.eval.score>2],[10,"Papers and projects",i=>i.section==="research"],[10,"Hands-on experiment",null]];
+const BUILD=[
+["LLM-as-a-judge pipeline","Intermediate, 6 h","Python, DeepEval","50 labelled cases → model answers → judge with rubric → report","Judge agrees with your labels (report Cohen's kappa)","confident-ai/deepeval"],
+["Tool-calling test harness","Beginner, 4 h","Python, pytest","YAML cases → agent → compare tool name and arguments → pass rate","Tool and argument accuracy over 3 repeat runs","openai/openai-agents-python"],
+["Agent trajectory evaluation","Advanced, 8 h","LangGraph, Phoenix","Trace agent → compare steps with reference path → score","Task success, extra steps, loops","Arize-ai/phoenix"],
+["RAG evaluation","Intermediate, 6 h","Ragas, a vector store","Gold questions → retrieve → answer → score","Context precision and recall, faithfulness","explodinggradients/ragas"],
+["Voice agent test bench","Advanced, 10 h","Pipecat, jiwer","Recorded scripts → STT → agent → log timings","WER, intent accuracy, p95 latency","pipecat-ai/pipecat"],
+["MCP server with an agent","Beginner, 3 h","MCP Python SDK","One tool → server → agent client → tests","Correct calls and clean error handling","modelcontextprotocol/python-sdk"]];
+function render(){
+ const q=$("q").value.toLowerCase(),days=+$("days").value,co=$("co").value,role=$("role").value,feed=!["plan","build","status"].includes(tab);
+ $("filters").style.display=feed?"":"none";
+ document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===tab));
+ const match=i=>(tab==="saved"||age(i)<=days)&&(!co||i.company===co)&&(!role||i.roles[role].score>0)&&(!q||(i.title+i.summary).toLowerCase().includes(q));
+ let h;
+ if(tab==="plan"){const day=new Date().toDateString(),done=load("done:"+day),used=new Set();
+  h=`<p>${Object.values(done).filter(Boolean).length} of 5 done today.</p>`+PLAN.map(([m,n,f],k)=>{
+   const picks=f?db.items.filter(i=>age(i)<=7&&!read[i.url]&&!used.has(i.url)&&f(i)).sort((a,b)=>total(b)-total(a)).slice(0,3):[];picks.forEach(i=>used.add(i.url));
+   const p=BUILD[Math.floor(Date.now()/6048e5)%BUILD.length];
+   return `<h2><label><input type="checkbox" data-d="${k}" ${done[k]?"checked":""}> ${m} min: ${n}</label></h2>`+(f?picks.map(card).join("")||"<p>Nothing unread this week.</p>":`<p>This week: ${p[0]}. ${p[3]}.</p>`)}).join("")}
+ else if(tab==="build")h=BUILD.map(([n,l,t,a,e,r])=>`<article><h3>${n}</h3><small>${l}. ${t}</small><div>${a}</div><div>Passes when measured: ${e}</div><a href="https://github.com/${r}">Reference repository</a></article>`).join("");
+ else if(tab==="status")h=Object.entries(db.status).map(([n,s])=>`<article><h3>${esc(n)}: ${s.ok?"working":"failed"}</h3><small>Last success ${when(s.last_success)}. ${esc(s.error||s.count+" entries")}</small></article>`).join("");
+ else h=db.items.filter(i=>(tab==="today"||(tab==="saved"?saved[i.url]:i.section===tab))&&match(i)).slice(0,60).map(card).join("")||"<p>No items match. Widen the date range or check Sources.</p>";
+ $("out").innerHTML=h}
+$("tabs").innerHTML=Object.entries(TABS).map(([k,v])=>`<button data-t="${k}">${v}</button>`).join("");
+document.onclick=e=>{const d=e.target.dataset;if(d.t)tab=d.t;else if(d.r){read[d.r]=!read[d.r];save("read",read)}else if(d.s){saved[d.s]=!saved[d.s];save("saved",saved)}else return;render()};
+document.onchange=e=>{const d=e.target.dataset.d;if(d){const k="done:"+new Date().toDateString(),v=load(k);v[d]=e.target.checked;save(k,v)}render()};
+$("q").oninput=render;
+fetch("data/items.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(j=>{db=j;$("stamp").textContent=`Last collected ${when(j.run)} (your local time)`;
+ [...new Set(j.items.map(i=>i.company))].sort().forEach(c=>$("co").add(new Option(c,c)));render()}).catch(e=>{$("stamp").textContent=`Couldn't load data (${e}). Run collect.py, then serve this folder.`;render()});
+</script>

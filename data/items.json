@@ -1,0 +1,2177 @@
+{
+ "items": [
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
+   "title": "crewAIInc/crewAI: 1.15.56",
+   "summary": "What's Changed Features Add model notes under LLM list items. Add individual settings for models in the LLM object. Bug Fixes Fix project files from replacing NumPy and other libraries during deployment checks. Harden create_model_from_schema against untrusted schemas. Fix SeleniumScrapingTool to send cookies only to its own site. Ensure a planned chat turn retains its tool results and can utilize earlier results. Documentation Update snapshot and changelog for v1.15.55. Contributors Vidit Ostwa",
+   "date": "2026-12-27T21:56:28+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+   "title": "crewAIInc/crewAI: 1.15.55",
+   "summary": "What's Changed Features Add XLSXSearchTool for semantic search over Excel files Implement reasoning_effort for GPT-6 Luna when it uses tools Strengthen the standalone kickoff loop for agents Allow agents to read the files of an always-on skill Export spans with CrewAI's own OTLP encoder Replace the MCP SDK with CrewAI's own client Send older tool results as outlines the agent can reread Show how long a chat turn has been waiting in the TUI Bug Fixes Fix restored memory to retain its model Resolv",
+   "date": "2026-12-26T22:01:52+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 5,
+     "why": "agent, mcp, memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+   "title": "openai/openai-agents-python: v0.30.0",
+   "summary": "0.30.0 (2026-12-24) Features configure the input format for initial guardrails ( #6951 ) ( f16f532 ) Bug Fixes allow input before a pending handoff on resume ( #6957 ) ( c5b16f3 ) allow RunState.add_input before a pending handoff ( #6962 ) ( f8bbbe9 ) avoid repeated output scans when restoring legacy RunState checkpoints ( #6917 ) ( e027576 ) compact only session history retained after appends ( #6984 ) ( 74e6551 ) deps-dev: bump coverage from 7.16.1 to 7.16.2 ( #6942 ) ( 126c124 ) deps: bump mc",
+   "date": "2026-12-24T08:36:13+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "title": "anthropics/claude-code: v2.1.358",
+   "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+   "date": "2026-12-24T03:55:01+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0",
+   "title": "Arize-ai/phoenix: arize-phoenix: v23.3.0",
+   "summary": "23.3.0 (2026-12-23) Features evaluators: add an Evaluations tab to project evaluator details ( #18707 ) ( 265213d ) evaluators: guard, gate and describe inputs on dataset evaluator forms ( #18694 ) ( b4facfd ) evaluators: let PXI edit dataset decision and built-in evaluators ( #18696 ) ( 7ffed4d ) evaluators: list a project evaluator's evaluations in GraphQL ( #18801 ) ( 3589cc8 ) settings: usage & retention settings ( #18969 ) ( 55595b7 ) Bug Fixes client: render Mustache prompts with Mustache ",
+   "date": "2026-12-23T21:40:01+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "title": "anthropics/claude-code: v2.1.357",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "date": "2026-12-23T03:05:04+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+   "title": "livekit/agents: livekit-agents@1.9.7",
+   "summary": "New providers and models PolyAI Dialog-RSN-1 : New livekit-plugins-polyai plugin adds realtime voice conversations with knowledge topics and tool calling. VLM Run : Adds realtime vision through vlmrun.LLM , including google/gemma4-e2b-it:realtime and geopavlakos/hamer , and gateway chat completions through openai.LLM.with_vlmrun() , defaulting to qwen/qwen4-35b-a3b . Gradium full-duplex TTS : New gradium.FullDuplexTTS voices two or three speakers in one stream with tags, and supports expressive ",
+   "date": "2026-12-22T21:06:19+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, tool call"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "voice, tts"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+   "title": "langchain-ai/langgraph: langgraph==1.3.6",
+   "summary": "Changes since 1.3.5 release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 ) feat(langgraph): let TranscriptChannel give each entry its search text ( #10282 ) fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel ( #10221 )",
+   "date": "2026-12-22T18:54:43+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "transcri"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "title": "anthropics/claude-code: v2.1.356",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "date": "2026-12-22T18:45:18+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
+   "title": "langchain-ai/langgraph: langgraph-checkpoint==4.4.2",
+   "summary": "Changes since checkpoint==4.4.1 release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 ) feat(langgraph): let TranscriptChannel give each entry its search text ( #10282 )",
+   "date": "2026-12-22T18:40:04+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "transcri"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "title": "anthropics/claude-code: v2.1.355",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "date": "2026-12-22T05:55:45+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+   "title": "openai/openai-agents-python: v0.29.0",
+   "summary": "0.29.0 (2026-12-21) Features add an optional A2A Agent executor ( #6670 ) ( 838fd6d ) add camera-assisted clothing stock checks to the GPT-Live example ( c671013 ) add cooperative cancellation for non-streaming Runner tasks ( #6778 ) ( efd5a2d ) expose Agents SDK runs through an optional A2A executor ( 838fd6d ) Bug Fixes a2a: reject malformed agent card entries before RPC dispatch ( #6870 ) ( a3ebdf3 ) a2a: reject oversized continuations before remote reads ( #6879 ) ( 29bbde2 ) accept advertis",
+   "date": "2026-12-21T21:16:51+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, a2a"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "title": "anthropics/claude-code: v2.1.354",
+   "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers \u2014 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers \u2014 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5 Changed effort to start at medium on Op",
+   "date": "2026-12-21T19:35:06+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
+   "title": "modelcontextprotocol/python-sdk: v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
+   "summary": "\u26a1 Bounded JSON decoding, elicitation lists, and Rich logging mcp 2.4.1 tightens request parsing and logging bounds on the 2.x line and refreshes the getting-started documentation. pip install --upgrade mcp==2.4.1 Decode 2026-07-28 Streamable HTTP bodies with pydantic_core.from_json() ( #4170 ). Modern Streamable HTTP request decoding now matches the legacy transport by using pydantic_core.from_json() instead of json.loads() , rejecting overly nested JSON before Pydantic model validation runs whi",
+   "date": "2026-12-21T13:21:11+00:00",
+   "source": "modelcontextprotocol/python-sdk",
+   "company": "modelcontextprotocol",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+   "title": "livekit/agents: livekit-agents@2.0.0b3",
+   "summary": "Answering machine detection and IVR navigation You can use AMD v1 again to classify the first greeting on an outbound SIP call before your agent speaks. A machine-ivr verdict starts IVR navigation by default, and you can also start navigation without running AMD. async with AMD ( session ) as detector : await ctx . api . sip . create_sip_participant ( request ) result = await detector . execute () Behavior changes Token mode : LiveKit Agents now supports token mode. Plugin provider reporting : P",
+   "date": "2026-12-19T23:27:52+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+   "title": "modelcontextprotocol/python-sdk: v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+   "summary": "\ud83d\udd10 New OAuth client, Skills, extensions API, and middleware mcp 2.4.0 introduces a batteries-included OAuth client ( mcp.client.oauth ), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10. pip install --upgrade mcp==2.4.0 Batteries-included client OAuth in mcp.client.oauth ( #4136 ). Pass auth= to Client using BrowserAuth (CLIs and desktop apps), OAuthApp (multi-user web apps), ClientCredentialsA",
+   "date": "2026-12-19T12:58:27+00:00",
+   "source": "modelcontextprotocol/python-sdk",
+   "company": "modelcontextprotocol",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54",
+   "title": "crewAIInc/crewAI: 1.15.54",
+   "summary": "What's Changed Bug Fixes Fix import of crewai and crewai-tools on a default install Documentation Update snapshot and changelog for v1.15.53 Contributors Vidit Ostwal (@Vidit-Ostwal) , Jo\u00e3o Moura (@joaomdmoura)",
+   "date": "2026-12-19T01:12:48+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0",
+   "title": "Arize-ai/phoenix: arize-phoenix: v23.2.0",
+   "summary": "23.2.0 (2026-12-18) Features add Reo.dev analytics to the web interface ( #18944 ) ( 84ff53c ) Bug Fixes cost: update built-in model token prices ( #18886 ) ( 10a9794 ) deps: update arize-phoenix-evals to 5.1.1 ( #18921 ) ( 2fa52c3 ) server: encode the experiment name in the JSON and CSV download filename ( #18925 ) ( bdb2c61 ) Documentation move README badges and star-history cards into the header ( #18963 ) ( 7eae566 ) polish README images, badges, and language bar ( #18962 ) ( 14bd071 )",
+   "date": "2026-12-19T00:26:40+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.4",
+   "title": "Arize-ai/phoenix: arize-phoenix-otel: v0.17.4",
+   "summary": "0.17.4 (2026-12-18) Bug Fixes otel: forward batch configuration options in BatchSpanProcessor ( #18520 ) ( fe85fae ) otel: keep IPv6 brackets in the inferred gRPC collector endpoint ( #17820 ) ( a676b54 ) otel: normalize scheme-less collector endpoint from environment ( #18546 ) ( f545e42 ) phoenix-otel: treat empty process env values as unset ( #17429 ) ( 86b9b5d ) Documentation remove roadmap links from READMEs ( #18685 ) ( ab46816 ) remove Slack community links from READMEs ( #18109 ) ( 02ed1",
+   "date": "2026-12-18T23:12:50+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.2",
+   "title": "Arize-ai/phoenix: arize-phoenix-evals: v5.1.2",
+   "summary": "5.1.2 (2026-12-18) Bug Fixes evals: clear criterion score columns when every row fails on re-evaluation ( #18832 ) ( baa055d ) tests: parse evals module sources as bytes so the all check passes on Windows ( #18942 ) ( e719d7c ), closes #18940",
+   "date": "2026-12-18T22:00:41+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.1.1",
+   "title": "Arize-ai/phoenix: arize-phoenix-client: v5.1.1",
+   "summary": "5.1.1 (2026-12-18) Bug Fixes client: keep nested ATIF subagents in the parent trace across files ( #18826 ) ( 622acee ) client: redact values in invalid env header warnings ( #18926 ) ( 1ec900d )",
+   "date": "2026-12-18T21:47:39+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "trace"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "title": "anthropics/claude-code: v2.1.353",
+   "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off Added tooltips that show a link's address on h",
+   "date": "2026-12-18T20:34:55+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "transcri"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+   "title": "livekit/agents: livekit-agents@1.9.6",
+   "summary": "New providers and models GPT-6.3 Astra : Available through the OpenAI plugin and LiveKit Inference ( openai/gpt-6.3-astra ), with low as its minimum reasoning effort. Function tools require the Responses API in the OpenAI plugin; Inference promotes reasoning=\"none\" to low and drops unsupported sampling parameters. Gemini Helium : Available through the Google plugin ( gemini-helium ) and LiveKit Inference ( google/gemini-helium ), with thinking levels from minimal to xhigh (default high ). Like o",
+   "date": "2026-12-18T19:41:13+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.1.0",
+   "title": "Arize-ai/phoenix: arize-phoenix: v23.1.0",
+   "summary": "23.1.0 (2026-12-18) Features api: define webhook event schemas in OpenAPI ( #18778 ) ( 7b780dd ) api: expose opt-in project costs on existing REST routes ( #18441 ) ( 3074529 ) evals: support Google Gemini Decisions API (gemini-decision-1) ( #17989 ) ( 465406c ) graphql: require a bounded first on every connection field ( #18785 ) ( c4c0d62 ) playground: expand the shared Playground and PXI model catalog ( #18812 ) ( 9510c3a ) Bug Fixes auth: disable user management when authentication is off ( ",
+   "date": "2026-12-18T18:32:29+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53",
+   "title": "crewAIInc/crewAI: 1.15.53",
+   "summary": "What's Changed Features Add optional openpyxl support for CrewAI. Add optional pdfplumber support for CrewAI. Move instructor into the CrewAI litellm extra. Resume conversational checkpoints as conversations. Bug Fixes Fix loading of checkout CrewAI-core in project runner. Fix kickoff tools offering to the planner and scope step events. Clear signed-out eval messages and adjust report link lifetime hint. Reject non-finite values in flow JSON output. Replace pickle artifacts with JSON in training",
+   "date": "2026-12-18T18:13:58+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+   "title": "openai/openai-agents-python: v0.28.0",
+   "summary": "0.28.0 (2026-12-18) Features add an optional typed A2A client for Python agents ( #6725 ) ( 80deee4 ) add optional speech synthesis limits to VoicePipeline ( #6730 ) ( 68164e6 ) identify model and guardrail failures in streamed runs ( #6727 ) ( 28d9e74 ) let integrations inspect and remove trace processors ( #6688 ) ( f997fdc ) mcp: add opt-in renewal for expired Streamable HTTP sessions ( #6658 ) ( ee04853 ) mcp: support per-agent approval for local MCP tool calls ( #6660 ) ( fdbea73 ) Bug Fixe",
+   "date": "2026-12-18T17:09:32+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 5,
+     "why": "agent, tool call, mcp, a2a"
+    },
+    "eval": {
+     "score": 2,
+     "why": "trace"
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, voice"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
+   "title": "langchain-ai/langgraph: langgraph==1.3.5",
+   "summary": "Changes since 1.3.4 release(prebuilt): 1.2.0, langgraph 1.3.5 ( #10228 )",
+   "date": "2026-12-18T16:12:26+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+   "title": "langchain-ai/langgraph: langgraph-prebuilt==1.2.0",
+   "summary": "Changes since prebuilt==1.1.3 release(prebuilt): 1.2.0, langgraph 1.3.5 ( #10228 ) feat(prebuilt): name the tool call in the config ToolNode runs a tool with ( #10192 ) release(langgraph): 1.3.4 ( #10208 ) release(checkpoint): 4.4.1 ( #10207 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(deps-dev): bump ty from 0.0.95 to 1.2.0 in /libs/prebuilt in the ty group across 1 directory ( #10046 ) release(langgraph): 1.3.3 ( #10141 ) chore(deps): bump langsmith to 0.16.12 to",
+   "date": "2026-12-18T16:06:58+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "tool call"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+   "title": "pipecat-ai/pipecat: v1.19.0",
+   "summary": "Added Added an encoding argument to GoogleSTTService for input audio that isn't LINEAR16 , such as MULAW or ALAW telephony audio, so it can go to Google without converting it to PCM first. (PR #3810 ) Added LiveKitParams.room_options , the rtc.RoomOptions the LiveKit transport connects to the room with. Its rtc_config sets the ICE transport type and ICE servers, for example to use only a TURN relay. (PR #5833 ) Added skip_if_running to BaseObject._register_event_handler() . A call of an event re",
+   "date": "2026-12-18T04:07:17+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "audio"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.1.0",
+   "title": "Arize-ai/phoenix: arize-phoenix-client: v5.1.0",
+   "summary": "5.1.0 (2026-12-17) Features api: define webhook event schemas in OpenAPI ( #18778 ) ( 7b780dd ) api: expose opt-in project costs on existing REST routes ( #18441 ) ( 3074529 ) Bug Fixes client: insert mustache prompt variable values verbatim ( #17748 ) ( c62c9b0 ) evals,client: restrict f-string template fields to data ( #18910 ) ( dfc1593 )",
+   "date": "2026-12-17T23:50:45+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.1",
+   "title": "Arize-ai/phoenix: arize-phoenix-evals: v5.1.1",
+   "summary": "5.1.1 (2026-12-17) Bug Fixes evals,client: restrict f-string template fields to data ( #18910 ) ( dfc1593 ) server,evals: stop mustache partials from reading files ( #18911 ) ( 4d7e2b1 )",
+   "date": "2026-12-17T23:38:36+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+   "title": "livekit/agents: livekit-agents@1.9.5",
+   "summary": "New providers and models Gemini Decision 2 : Supported by the Google plugin and LiveKit Inference as gemini-decision-2 and google/gemini-decision-2 , respectively. Meta Muse Realtime Voice : Supported by the Meta plugin and LiveKit Inference as meta.realtime.RealtimeModel() and meta/muse-realtime-voice-1.0 , respectively. It's a speech-to-speech model, so an AgentSession using it needs no separate STT, TTS, or VAD. LiveKit Inference also adds meta/muse-ember-1.1 to its Meta LLMs. Security Teleme",
+   "date": "2026-12-17T20:00:54+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 5,
+     "why": "speech, voice, tts"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "title": "anthropics/claude-code: v2.1.352",
+   "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and",
+   "date": "2026-12-17T18:35:15+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+   "title": "anthropics/claude-code: v2.1.351",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "date": "2026-12-16T23:15:14+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+   "title": "livekit/agents: livekit-agents@1.9.4",
+   "summary": "Custom interruption detectors You can now plug your own interruption detector into AgentSession or Agent to distinguish genuine interruptions from backchannels. Krisp VIVA turn-taking and interruption prediction use this new hook, with fallback to VAD if detection fails. session = AgentSession ( vad = inference . VAD (), stt = ..., llm = ..., tts = ..., turn_handling = { \"turn_detection\" : krisp . TurnDetector (), \"interruption\" : { \"mode\" : krisp . InterruptionDetector ()}, }, ) New providers a",
+   "date": "2026-12-16T21:17:07+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "tts, turn-taking"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+   "title": "anthropics/claude-code: v2.1.350",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "date": "2026-12-16T19:45:09+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+   "title": "anthropics/claude-code: v2.1.349",
+   "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE",
+   "date": "2026-12-16T18:15:07+00:00",
+   "source": "anthropics/claude-code",
+   "company": "anthropics",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "tool call, mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+   "title": "langchain-ai/langgraph: langgraph==1.3.4",
+   "summary": "Changes since 1.3.3 release(langgraph): 1.3.4 ( #10208 ) release(checkpoint): 4.4.1 ( #10207 ) feat(langgraph): deprecate step_timeout on invoke() and stream() ( #10205 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 )",
+   "date": "2026-12-16T17:53:02+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+   "title": "langchain-ai/langgraph: langgraph-checkpoint==4.4.1",
+   "summary": "Changes since checkpoint==4.4.0 release(checkpoint): 4.4.1 ( #10207 ) fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors ( #10206 )",
+   "date": "2026-12-16T17:15:24+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.0",
+   "title": "Arize-ai/phoenix: arize-phoenix-evals: v5.1.0",
+   "summary": "5.1.0 (2026-12-16) Features evals: support Google Gemini Decisions API (gemini-decision-1) ( #17989 ) ( 465406c ) Bug Fixes evals: allow overriding max_retries in OpenAI, Azure, and Anthropic LLM factories ( #18597 ) ( 2ae07b3 )",
+   "date": "2026-12-16T16:59:19+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.298",
+   "summary": "0.3.298 (2026-12-16) Security Hugging Face eval.yaml tasks accept only plain data arguments for their solvers and scorers ( #7334 ) ( 4bfd494 ) npm publish refuses extra or misplaced tarball members and always uses the npm registry ( #7369 ) ( 1945faf ) Features eval-set: external runners can use eval_set's completion verdicts ( #6460 ) ( 631cf46 ) eval-set: keep an explicit ACP transport in selection mode ( #6462 ) ( 935d18c ) hooks: on_model_usage tells a hook which ModelEvent its usage belong",
+   "date": "2026-12-16T13:53:21+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+   "title": "langchain-ai/langgraph: langgraph-cli==0.5.2",
+   "summary": "Changes since cli==0.5.1 release(cli): 0.5.2 ( #10190 ) fix(cli): patch minimatch in JavaScript examples ( #10178 ) chore(cli): add deprecation warning for langgraph up and billing notice ( #10110 )",
+   "date": "2026-12-15T17:57:10+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.3",
+   "title": "Arize-ai/phoenix: arize-phoenix-sqlean: v0.2.3",
+   "summary": "0.2.3 (2026-12-15) Bug Fixes phoenix-sqlean: bump bundled SQLite to 3.55.0 ( #18747 ) ( b82b40b )",
+   "date": "2026-12-15T01:26:36+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+   "title": "langchain-ai/langgraph: langgraph-checkpoint-conformance==0.0.3",
+   "summary": "Initial release",
+   "date": "2026-12-14T23:05:17+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-providers-3",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-providers-3: Check the LLM service tests' negative outcomes once the work is done",
+   "summary": "The Zoom rejected-settings test records the reconnect backoff and checks, once the service has stopped, that no reconnect was waited for. The Rime playback tests check for a late truncate, cancel or error after the service has stopped, which it does only once its requests are done, instead of after a fixed sleep. The Sarvam settings test checks that no error was pushed, and an OpenAI Responses test checks that a provider item's key order doesn't stop the next request from continuing the previous",
+   "date": "2026-12-14T23:03:01+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-providers-2",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-providers-2: Tighten the TTS service tests where the public API rewrite weakened them",
+   "summary": "The ElevenLabs dialogue test checks again that late alignment for an interrupted context leaves no word clock behind; nothing public reaches the clocks, so it keeps a baseline entry like the plain ElevenLabs test. The pause_frame_processing tests hold the first isFinal back until the next context arrives, or release it after the context closes, so their order no longer depends on time windows. The Azure test speaks markers again, the OpenAI Realtime interruption test checks that the next turn's ",
+   "date": "2026-12-14T22:51:33+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "tts"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-providers-1",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-providers-1",
+   "summary": "Use the public API in the STT service tests",
+   "date": "2026-12-14T22:29:17+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-core-5",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-core-5: Use the public API in the eval session and suite tests",
+   "summary": "The tests read the bot's events from a stream they build, start a client against a stand-in bot connection to see what the user's side sends, and check what the session asks of the bot from what a fake bot receives.",
+   "date": "2026-12-14T22:29:17+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+   "title": "langchain-ai/langgraph: langgraph-checkpoint==4.4.0",
+   "summary": "Changes since checkpoint==4.3.2 release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directory ( #10052 ) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks ( #10116 ) chore(deps-dev): bump the major group in /libs/checkpoint with 2 updates ( #10061 ) feat(langgraph): add TranscriptChannel ( #10089 ) feat(checkpoint): add transcript storage to the saver interface ( #9725 ) ",
+   "date": "2026-12-14T22:29:11+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "transcri"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-core-4",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-core-4: Wait for results in the summarization tests and restore two lost checks",
+   "summary": "The summarization tests end their pipeline once the summary result has passed, and the dedicated-LLM tests wait for the summary task, instead of sleeping for a fixed time. The OpenAI Live backend-error test checks that a delegation with nothing said sends the instruction alone, and the audio context remove test uses distinct bytes, so a stale split sample would show. The deferred-close aggregator tests settle in one pass of the event loop, and the TTFB window is bounded by the timeout itself.",
+   "date": "2026-12-14T22:29:03+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "audio"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.3",
+   "title": "livekit/agents: livekit-agents@1.9.3",
+   "summary": "Decision guardrails You can now use the beta DecisionGuardrail to check user turns, outgoing sentences, and completed agent turns with a decision model. Block replies, steer a turn\u2019s instructions, or run tools directly and force the LLM\u2019s next tool choice. BlockResponse | None: if ev.get(\"abusive\", 0.0) > 0.8: return BlockResponse(say=\"I'm going to end the call here.\") return None\"> guardrail = DecisionGuardrail ( session , model = \"openai/gpt-6-luna-decisions\" ) @ guardrail . on_user_turn ( dec",
+   "date": "2026-12-14T22:03:46+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+   "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.7",
+   "summary": "OpenAI Agents SDK for Python v1.0.0-alpha.7 Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs. Upgrading from alpha.6 ? A command retry can ask for approval again. The SDK can reject a successful MCP response before your transform runs. If you run the POSIX gateway, check where you installed the SDK. Upgrading ",
+   "date": "2026-12-14T18:56:50+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-core-3",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-core-3",
+   "summary": "Share the latency observer tests' turn driver through the base class",
+   "date": "2026-12-14T16:58:59+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-core-2",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-core-2",
+   "summary": "Read the fake Redis client's published messages through a public name",
+   "date": "2026-12-14T16:58:23+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-core",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebase-core: Use the public API in the core worker and pipeline tests",
+   "summary": "The runner, base worker, worker observer, frame processor and pipeline tests check what the code does instead of reading private state: A worker starts inactive with active=False, a child gets its parent from add_workers(), and a child finishes with stop(). Flush probes held or let go of are seen in the BusFlushProgressMessages the workers send. A job handler outliving the worker is seen in the handler being cancelled. Frames the observer and ParallelPipeline must not keep alive are checked with",
+   "date": "2026-12-14T16:57:46+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebasebase",
+   "title": "pipecat-ai/pipecat: backup-pre-main-rebasebase: Flag private members of a test's own fakes too",
+   "summary": "The check exempted any name the test file defined, on any object, so a fake's own self._stream also hid session._stream on a Pipecat object. Only members reached through self, cls or super() are exempt now, and a fake the test reads from outside uses public names.",
+   "date": "2026-12-14T16:57:14+00:00",
+   "source": "pipecat-ai/pipecat",
+   "company": "pipecat-ai",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+   "title": "promptfoo/promptfoo: 0.128.0",
+   "summary": "0.128.0 (2026-12-13) \u26a0 BREAKING CHANGES deps: make OpenCode and Docker npm opt-in and harden builds ( #13102 ) Features cli: support ModelAudit 0.3.0 and SARIF baselines ( #13194 ) ( 545ef0e ) examples: add FLUX 3.1 image and video evals ( #13134 ) ( efe1ca7 ) examples: evaluate Qwen Audio 3.1 speech models ( #13138 ) ( 2c90c72 ) plugins: ship the AI agent plugin with the npm package ( #13107 ) ( ed2ee43 ) providers: add Claude Managed Agents workflows ( #11550 ) ( b2c8bba ) providers: add Fish ",
+   "date": "2026-12-13T07:33:50+00:00",
+   "source": "promptfoo/promptfoo",
+   "company": "promptfoo",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, audio"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+   "title": "langchain-ai/langgraph: langgraph==1.3.3",
+   "summary": "Changes since 1.3.2 release(langgraph): 1.3.3 ( #10141 ) feat(langgraph): deprecate v3 event streaming ( #10137 ) fix(langgraph): let two runs on one TranscriptChannel thread both finish ( #10109 ) fix(langgraph): stop an async run once one of its saves has failed ( #10139 ) test(langgraph): cover going back in time on a TranscriptChannel thread ( #10115 ) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra ( #10113 ) fix(langgraph): only project finalized AIMessages into run.mess",
+   "date": "2026-12-12T00:30:23+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "transcri"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
+   "title": "crewAIInc/crewAI: 1.15.52",
+   "summary": "What's Changed Features Add native async execution to JevDecisionTool Wire notebooks into rag data type discovery Graduate conversational agents and agent projects from experimental Add decision predicate guardrail Add deterministic comparison of persisted flow states Add crewai flow states to list a flow's persisted states Add Jev Score questions Add confidence-aware route selector for Jev Choice results Add hosted tool search with async tool execution on Responses Add read-only inspection of a",
+   "date": "2026-12-11T18:52:28+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "rag"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.2",
+   "title": "livekit/agents: livekit-agents@1.9.2",
+   "summary": "Translation through LiveKit Inference You can now run Gemini Live Translate through LiveKit Inference, translate speech into a target language, and retarget a running session. session = TranslationSession ( model = inference . TranslationModel ( \"google/gemini-4-live-translate\" , target_language = \"es\" ) ) await session . start ( room = ctx . room ) New providers and models StepFun : new speech and chat plugin with stepaudio-2.5-asr-stream , stepaudio-3-asr-max , streaming TTS, step-5-preview , ",
+   "date": "2026-12-10T19:21:57+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 5,
+     "why": "speech, asr, tts"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.297",
+   "summary": "0.3.297 (2026-12-09) Breaking Changes dataset: datasets that rely on the default FieldSpec to read sandbox , files , or setup must now map those fields explicitly, and datasets read with a FieldSpec or a Hugging Face eval.yaml can no longer reference input media files outside the dataset's directory. An eval whose model base URL has a credential-named query parameter (such as ?api-key=... ) can no longer be retried from its log with eval_retry() when the retry creates that model from the log: th",
+   "date": "2026-12-09T20:55:17+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+   "title": "openai/openai-agents-python: v0.27.0",
+   "summary": "0.27.0 (2026-12-09) Features realtime: include the call ID in tool start and end events ( #6450 ) ( 383b222 ) tracing: let processors opt in to function tool call IDs ( #6526 ) ( 82a5816 ) Bug Fixes ci: disable persisted checkout credentials in test jobs ( #6328 ) ( b5ee3d5 ) close sequential MCP connections in reverse order after a retry ( #6512 ) ( 28eba92 ) deps-dev: bump aiosqlite from 0.21.0 to 0.22.1 ( #6551 ) ( 5c0bcd3 ) deps-dev: bump fastapi from 0.162.2 to 0.162.5 ( #6552 ) ( 38e4012 )",
+   "date": "2026-12-09T18:30:20+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 5,
+     "why": "agent, tool call, mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+   "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.6",
+   "summary": "Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance. Upgrading Breaking change in v1. Alpha.5 limited each run to 10 model calls by default. Alpha.6 has no default limit ( max_turns=None ). A tool or handoff loop can keep running and adding to your costs. Classic still default",
+   "date": "2026-12-09T05:58:13+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.296",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.296",
+   "summary": "0.3.296 (2026-12-08) Breaking Changes under a cost limit, a model call whose provider reports no usage now fails the sample. Turn streaming off for that provider, or ask it to report usage. A solver file passed to --solver (or SolverSpec) must define a @solver or @agent ; undecorated agent functions are no longer bridged. Decorate the function with @agent and use agent_bridge() (see the agent bridge docs). transformer_lens: the transformer_lens provider now requires transformer_lens>=4.0 and a T",
+   "date": "2026-12-08T23:23:45+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
+   "title": "crewAIInc/crewAI: 1.15.51",
+   "summary": "What's Changed Features Add paginated read-only sqlite state history. Bug Fixes Fix usage of provider-qualified catalog windows for OpenAI-compatible providers. Fix separation of arxiv results with the rule. Fix handling of non-UTF-8 eval token files as no evaluation pending. Fix handling of non-UTF-8 user data files as corrupt, not fatal. Fix separation of Serply query string with a question mark. Fix Linkup, Scrapfly and Invoke Automation tools to accept BaseTool options. Contributors Austin L",
+   "date": "2026-12-08T22:39:36+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+   "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.5",
+   "summary": "OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=\"all\" on Sandbox when you create or restore a session. The default, \"core\" , still limits which variables commands inherit. Use \"all\" only if commands the model runs may read the executor's tool credentials. The SDK excludes reserved SDK and runtime variables. Stdio MCP servers use separate environment settings. Highlights Pass a Pydantic model as outp",
+   "date": "2026-12-07T19:05:24+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/longc%2Fdelegation-e2e-m3",
+   "title": "livekit/agents: longc/delegation-e2e-m3",
+   "summary": "tests: the Getaway traveler hears of a booking told without its name",
+   "date": "2026-12-05T17:23:47+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/longc%2Fdelegation-e2e-m2",
+   "title": "livekit/agents: longc/delegation-e2e-m2: a2a: a queued answer that was not taken says which message",
+   "summary": "On queue, an answer admitted while its task waited but refused at pickup was told only the bare reason, on the task's own response, where it read as the task's words with no subject. Its progress now names the message, quoted from its receipt and capped at 80 characters, and says it was not taken.",
+   "date": "2026-12-05T08:45:55+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, a2a"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50",
+   "title": "crewAIInc/crewAI: 1.15.50",
+   "summary": "What's Changed Features Add approval stand-in to specify reason for resumed call Bug Fixes Fix preservation of any-value schemas in strict anyof/oneof Fix preservation of legacy arxiv ID prefixes in downloads Require transformers version >=5.17.0 due to security advisory Performance Optimize managed agent's state saving to occur once per turn Documentation Update snapshot and changelog for v1.15.49 Contributors Kiko0301 , iris-clawd , Jo\u00e3o Moura (@joaomdmoura) , sallyw02",
+   "date": "2026-12-04T22:04:00+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.295",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.295",
+   "summary": "0.3.295 (2026-12-04) Breaking Changes eval_retry() refuses a log whose evaluated model, role model or eval config held a credential in a request header, a model arg or a base URL, because the log no longer records it. This includes a header set by the task's own config . Pass the values again when retrying, with extra_headers , model_args or model_roles (added in #6876 ); a log with a redacted base URL can't be retried. Features analysis: data frame columns for what a sentinel did ( #6893 ) ( 77",
+   "date": "2026-12-04T17:22:38+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/livekit/agents/releases/tag/longc%2Fdelegation-e2e-m1",
+   "title": "livekit/agents: longc/delegation-e2e-m1",
+   "summary": "Delegation e2e suite: milestone 1, the suite (102 scenarios, 55 green\u2026",
+   "date": "2026-12-04T16:53:27+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+   "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.4",
+   "summary": "OpenAI Agents SDK v1.0.0-alpha.4 Custom instructions now replace the Codex base prompt when supplied to Agent . When you omit instructions, the default prompt stays in place. Set instructions_mode=\"codex\" to append your instructions to the base prompt as in alpha.3. Highlights Validate final answers against JSON Schema before returning them to callers. Apply tool policies and defer individual function definitions. Let Codex recover from invalid arguments in the same turn for decorated functions ",
+   "date": "2026-12-04T03:46:21+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.49",
+   "title": "crewAIInc/crewAI: 1.15.49",
+   "summary": "What's Changed Bug Fixes Fix agent to offer state tools only when the agent may change a field. Fix RAG to parse BOM-prefixed XML bodies instead of reopening the source. Fix tools to preserve empty Exa content option dictionaries. Documentation Update signer example to refuse a missing user. Performance Improve resolution of an agent's platform apps in one request. Contributors Kiko0301 , Jo\u00e3o Moura (@joaomdmoura)",
+   "date": "2026-12-03T23:20:32+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "rag"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+   "title": "promptfoo/promptfoo: 0.127.0",
+   "summary": "0.127.0 (2026-12-02) \u26a0 BREAKING CHANGES deps: update proxy-agent and reject FTP-hosted PAC ( #12614 ) deps: Promptfoo requires Node.js ^22.22.2, ^24.15.0 or >=26. Features providers: add portable Bedrock Converse schemas ( #11825 ) ( a931683 ) providers: add portable Gemini config schemas ( #11824 ) ( 07a2023 ) providers: expose LiteLLM config schemas ( #12613 ) ( 018fc35 ) providers: expose Vertex Responses config schemas ( #12643 ) ( 44770eb ) providers: support config.model for Vertex Respons",
+   "date": "2026-12-02T22:46:07+00:00",
+   "source": "promptfoo/promptfoo",
+   "company": "promptfoo",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.48",
+   "title": "crewAIInc/crewAI: 1.15.48",
+   "summary": "What's Changed Features Keep tool calls and results across conversational turns ( #10026 ) Pause a conversation turn for approval before listed tools run ( #10030 ) Let load_skill read a skill's reference files ( #10029 ) Sign each MCP HTTP request with an httpx.Auth ( #10028 ) Bug Fixes Fix build tool schemas whose property names start with an underscore ( #10138 ) Resolve traversal issue by treating only .. path segments ( #10091 ) Fix unique generation of tool-call IDs ( #10046 ) Bump semver ",
+   "date": "2026-12-02T17:27:14+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "tool call, mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+   "title": "openai/openai-agents-python: OpenAI Agents SDK v1.0.0-alpha.3",
+   "summary": "OpenAI Agents SDK v1.0.0-alpha.3 Build agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your application supplies tools, access checks, approvals, and storage. What's changed from openai_agents import Agent, Runner now selects Codex. The wheel includes the compiled engine. Existing Python workflows can use openai_agents.classic , including Voice and Python model adapters. Use openai_agents.realtime for speech-to-speech ap",
+   "date": "2026-12-02T08:37:55+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, voice"
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.294",
+   "summary": "0.3.294 (2026-12-01) Features sentinel: a sentinel inside Inspect records when each check ran and how long it took ( #6859 ) ( 327f1bb ) sentinel: a sentinel sidecar's times, unjudged stages and totals are in the eval log ( #6881 ) ( f1de9ca ) Bug Fixes inspect ctl config --max-connections reaches models that start generating after the retune ( #6874 ) ( 2827765 ) multi-epoch eval no longer aborts when a metric rejects partial epochs during progress or cancellation ( #6873 ) ( 696ee53 ) retry Gi",
+   "date": "2026-12-01T22:44:10+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7",
+   "title": "confident-ai/deepeval: python-v4.3.7",
+   "summary": "new release",
+   "date": "2026-12-01T19:40:45+00:00",
+   "source": "confident-ai/deepeval",
+   "company": "confident-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+   "title": "openai/openai-agents-python: v0.26.2",
+   "summary": "Special thanks Thanks to Luca Franco for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. Original report \u00b7 Python fix 0.26.2 (2026-12-01) Bug Fixes clean the session window when a compaction wrapper's store applies the limit ( 81d25ba ) deps: bump actions/create-github-app-token from 3.3.0 to 3.4.0 ( #6301 ) ( 229d04d ) deps: bump actions/upload-artifact from 7.0.1 to 7.0.2 ( #6302 ) ( 1d230d1 ) deps: bump astral-sh/setup-uv from 10.3",
+   "date": "2026-12-01T18:47:42+00:00",
+   "source": "openai/openai-agents-python",
+   "company": "openai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, tool call"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.293",
+   "summary": "0.3.293 (2026-12-01) Breaking Changes score(action=\"append\") now raises ValueError when epochs_reducer differs in name or parameters from the reducers recorded for existing scores (mean if none was recorded). The order must also match. Omit epochs_reducer to use the log's reduction, or use action=\"overwrite\" with all the scorers whose results you want to keep. a None value under a dictionary score key is no longer counted as 0 by per-key metrics ( metrics={\"key\": [...]} ) or by the max , mode , ",
+   "date": "2026-12-01T16:21:44+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.47",
+   "title": "crewAIInc/crewAI: 1.15.47",
+   "summary": "What's Changed Documentation Update snapshot and changelog for v1.15.46 Other Changes Update litellm model catalog for v1.15.47 Contributors Jo\u00e3o Moura (@joaomdmoura)",
+   "date": "2026-11-30T13:42:56+00:00",
+   "source": "crewAIInc/crewAI",
+   "company": "crewAIInc",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6",
+   "title": "confident-ai/deepeval: python-v4.3.6",
+   "summary": "new release",
+   "date": "2026-11-25T16:18:25+00:00",
+   "source": "confident-ai/deepeval",
+   "company": "confident-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.5",
+   "title": "confident-ai/deepeval: python-v4.3.5",
+   "summary": "new release",
+   "date": "2026-11-24T03:23:50+00:00",
+   "source": "confident-ai/deepeval",
+   "company": "confident-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.292",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.292",
+   "summary": "0.3.292 (2026-11-23) Breaking Changes exclude_samples() and zero_samples() now return None , and DispositionResult is no longer exported. Read the affected samples and scores from the log instead of result.applied or result.unchanged . inspect log exclude and inspect log zero no longer accept --json and print a summary instead of per-sample lines; update scripts to read the log or the summary. sandbox providers' task_init , task_init_environment and task_cleanup now run in the launch directory i",
+   "date": "2026-11-23T17:57:50+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.126.0",
+   "title": "promptfoo/promptfoo: 0.126.0",
+   "summary": "0.126.0 (2026-11-18) Before upgrading Derived metrics. Check string formulas in derivedMetrics . Arithmetic, comparisons, ternaries and score names such as __count still work. Function calls, property access, assignments and formulas longer than 1,024 characters now stop the evaluation before any test cases run. For example, replace max(a, b) with a > b ? a : b . For more complex logic, use a function in a JavaScript config. Formula syntax \u00b7 #12125 Full-repository code scans. Install and run Pro",
+   "date": "2026-11-18T20:59:28+00:00",
+   "source": "promptfoo/promptfoo",
+   "company": "promptfoo",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3",
+   "title": "promptfoo/promptfoo: code-scan-action: 0.2.3",
+   "summary": "0.2.3 (2026-11-18) Changes Full-repository scans use the patched filesystem MCP server 2.3.0 and can share eligible committed text files from the compared revision with the hosted scanner. Working-tree changes and untracked files stay outside that snapshot. Set diffsOnly: true in the scan configuration to share only the Git diff. The action runs the scanner with its bundled Node.js 24 runtime. #12185 After each scan, the action removes its temporary Promptfoo CLI installation, including when the",
+   "date": "2026-11-18T19:00:08+00:00",
+   "source": "promptfoo/promptfoo",
+   "company": "promptfoo",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "mcp"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.291",
+   "summary": "0.3.291 (2026-11-17) Features count samples of a finished log as failures with an empty-attempt run and inspect log zero ( #6579 ) ( 7e056a2 ) eval-set selection workers can run their tasks with empty_attempt() for zero_samples() ( #6605 ) ( 2dada81 ) exclude samples of a finished log from its metrics, from Python or inspect log exclude ( #6543 ) ( dcb464f ) hf: option to ignore a model repository's generation config, and record template and generation settings in the log ( #6610 ) ( 33308b0 ) i",
+   "date": "2026-11-17T22:04:08+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.290",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.290",
+   "summary": "0.3.290 (2026-11-13) Features active_model_event_id() returns the in-flight model call attempt's event id ( #6529 ) ( c060c20 ) each message keeps one id through the agent bridge and the log, and tool events record the message that proposed them ( #6143 ) ( 187d19f ) excluded epochs are left out of epoch reduction, and score reasons gain excluded and zeroed ( #6528 ) ( b4aa05b ) google: support Gemini 4 Carbon ( #6466 ) ( 8c6f22a ) google: support Gemini 4 Hydrogen ( #6547 ) ( d0c2ae1 ) logs of ",
+   "date": "2026-11-14T21:14:27+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4",
+   "title": "explodinggradients/ragas: v0.4.4",
+   "summary": "This release restores a working install, fixes a published security vulnerability, and makes Ragas work again with current OpenAI and Anthropic models. pip install -U ragas Highlights import ragas works again. A fresh install pulled in langchain-community 0.4, which removed the VertexAI modules Ragas imported at start-up, so the import failed with ModuleNotFoundError . Those imports are now optional. ( #2956 ) Security fix for multimodal metrics ( CVE-2026-6587 ). See the security section below.",
+   "date": "2026-11-14T03:06:20+00:00",
+   "source": "explodinggradients/ragas",
+   "company": "explodinggradients",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "rag"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4rc1",
+   "title": "explodinggradients/ragas: v0.4.4rc1",
+   "summary": "This is a release candidate for 0.4.4. It restores a working install, fixes a published security vulnerability, and makes Ragas work again with current OpenAI and Anthropic models. Please try it and report anything that breaks before the final release. pip install --pre ragas==0.4.4rc1 Highlights import ragas works again. A fresh install pulled in langchain-community 0.4, which removed the VertexAI modules Ragas imported at start-up, so the import failed with ModuleNotFoundError . Those imports ",
+   "date": "2026-11-13T21:20:26+00:00",
+   "source": "explodinggradients/ragas",
+   "company": "explodinggradients",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "rag"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  }
+ ],
+ "status": {
+  "OpenAI": {
+   "ok": false,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "last_success": null
+  },
+  "Google DeepMind": {
+   "ok": false,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "last_success": null
+  },
+  "Hugging Face": {
+   "ok": false,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "last_success": null
+  },
+  "Microsoft Research": {
+   "ok": false,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "last_success": null
+  },
+  "NVIDIA": {
+   "ok": false,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "last_success": null
+  },
+  "arXiv agents and evals": {
+   "ok": false,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "last_success": null
+  },
+  "arXiv speech": {
+   "ok": false,
+   "error": "<urlopen error [Errno -2] Name or service not known>",
+   "last_success": null
+  },
+  "openai/openai-agents-python": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "anthropics/claude-code": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "langchain-ai/langgraph": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "crewAIInc/crewAI": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "microsoft/autogen": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "modelcontextprotocol/python-sdk": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "confident-ai/deepeval": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "explodinggradients/ragas": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "promptfoo/promptfoo": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "Arize-ai/phoenix": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "UKGovernmentBEIS/inspect_ai": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "livekit/agents": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  },
+  "pipecat-ai/pipecat": {
+   "ok": true,
+   "count": 10,
+   "last_success": "2026-12-28T04:10:12.115955+00:00"
+  }
+ },
+ "run": "2026-12-28T04:10:12.115955+00:00"
+}
