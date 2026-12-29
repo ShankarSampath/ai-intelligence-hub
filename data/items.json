@@ -1,6 +1,75 @@
 {
  "items": [
   {
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299",
+   "title": "UKGovernmentBEIS/inspect_ai: v0.3.299",
+   "summary": "0.3.299 (2026-12-29) Breaking Changes On a local filesystem, writing a log to a path that is a symbolic link now raises an error where it wrote the linked file before. On Linux and macOS the same applies to logs.json , eval-set.json , .eval-set-id , listing.json and the embedded viewer files. To write to such a path again, remove the link or replace it with a regular file. Writes that this PR does not change can still write the linked file. Among them: a header-only edit of an .eval log; a strea",
+   "date": "2026-12-29T21:36:11+00:00",
+   "source": "UKGovernmentBEIS/inspect_ai",
+   "company": "UKGovernmentBEIS",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0",
+   "title": "Arize-ai/phoenix: arize-phoenix-evals: v5.2.0",
+   "summary": "5.2.0 (2026-12-29) Features evals: add score_names to evaluators ( #19120 ) ( 8d8c09a ) Bug Fixes evals: detect f-string templates with format specs and indexing ( #18946 ) ( a0c0d11 ) evals: render template variables the way evaluators expect ( #18945 ) ( a5354bb ) evals: report decision model evaluations as the DECISION annotator kind ( #19059 ) ( 9d85306 ) Documentation state the Python 3.11 minimum on installation surfaces ( #19137 ) ( 55b7789 )",
+   "date": "2026-12-29T18:55:45+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0",
+   "title": "Arize-ai/phoenix: arize-phoenix: v23.5.0",
+   "summary": "23.5.0 (2026-12-29) Features annotations: link project evaluator annotations to their evaluator trace ( #18806 ) ( f404bfa ) playground: first-class OpenRouter support with chat and decision models ( #19121 ) ( 8f2f03f ) Bug Fixes deps: update arize-phoenix-otel to 0.17.5 ( #19246 ) ( 36c3e63 ) evaluators: reject LLM evaluators whose prompt can't answer every output ( #19228 ) ( 0c17989 ) Documentation adopt the golden rule for AI-assisted contributions in CONTRIBUTING.md ( #19266 ) ( 7710601 ) ",
+   "date": "2026-12-29T18:44:52+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, trace"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
    "title": "langchain-ai/langgraph: langgraph-checkpoint-postgres==3.3.1",
    "summary": "Changes since checkpointpostgres==3.3.0 release(checkpoint-postgres): 3.3.1 ( #10353 ) feat(checkpoint-postgres): prune threads that use a DeltaChannel ( #10351 ) release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 ) release(checkpoint): 4.4.1 ( #10207 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres ( #10143 ) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks ( #101",
@@ -8900,132 +8969,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.290",
-   "title": "UKGovernmentBEIS/inspect_ai: v0.3.290",
-   "summary": "0.3.290 (2026-11-13) Features active_model_event_id() returns the in-flight model call attempt's event id ( #6529 ) ( c060c20 ) each message keeps one id through the agent bridge and the log, and tool events record the message that proposed them ( #6143 ) ( 187d19f ) excluded epochs are left out of epoch reduction, and score reasons gain excluded and zeroed ( #6528 ) ( b4aa05b ) google: support Gemini 4 Carbon ( #6466 ) ( 8c6f22a ) google: support Gemini 4 Hydrogen ( #6547 ) ( d0c2ae1 ) logs of ",
-   "date": "2026-11-14T21:14:27+00:00",
-   "source": "UKGovernmentBEIS/inspect_ai",
-   "company": "UKGovernmentBEIS",
-   "section": "evals",
-   "roles": {
-    "agent": {
-     "score": 2,
-     "why": "agent"
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 100,
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0",
    "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T15:00:18.200194+00:00"
+   "last_success": "2026-12-29T23:38:41.870335+00:00"
   }
  },
- "run": "2026-12-29T15:00:18.200194+00:00"
+ "run": "2026-12-29T23:38:41.870335+00:00"
 }
