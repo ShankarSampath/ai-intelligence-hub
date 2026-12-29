@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+   "title": "langchain-ai/langgraph: langgraph-checkpoint-postgres==3.3.1",
+   "summary": "Changes since checkpointpostgres==3.3.0 release(checkpoint-postgres): 3.3.1 ( #10353 ) feat(checkpoint-postgres): prune threads that use a DeltaChannel ( #10351 ) release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 ) release(checkpoint): 4.4.1 ( #10207 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres ( #10143 ) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks ( #101",
+   "date": "2026-12-29T05:17:54+00:00",
+   "source": "langchain-ai/langgraph",
+   "company": "langchain-ai",
+   "section": "agents",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.5",
    "title": "Arize-ai/phoenix: arize-phoenix-otel: v0.17.5",
    "summary": "0.17.5 (2026-12-28) Bug Fixes otel: emit file-endpoint credential warning in register and span processors ( #19144 ) ( f0e7077 ) otel: preserve env client headers when register gets api_key ( #19231 ) ( f65a1b4 ) Documentation state the Python 3.11 minimum on installation surfaces ( #19137 ) ( 55b7789 )",
@@ -16,6 +39,75 @@
     "eval": {
      "score": 0,
      "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45380v1",
+   "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+   "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and after SFT and tracks acceptance and correctness separately. Auditing 15 checkpoint",
+   "date": "2026-12-28T18:58:01+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45354v1",
+   "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+   "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continua",
+   "date": "2026-12-28T18:48:13+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "retrieval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45348v1",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows whi",
+   "date": "2026-12-28T18:46:40+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
     },
     "voice": {
      "score": 0,
@@ -47,6 +139,995 @@
    }
   },
   {
+   "url": "https://arxiv.org/abs/2612.45303v1",
+   "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+   "summary": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence acquisition. We introduce Q-PAIR, a framework for learning symbolic world models from successive documents. As a language model builds a knowledge grap",
+   "date": "2026-12-28T18:23:00+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45263v1",
+   "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
+   "summary": "Mainstream multilingual Large Language Models (LLMs) still offer limited support for low-resource languages such as Sinhala. We present SinhalaLM, a 32.85M-parameter decoder-only language model trained from scratch on a Sinhala corpus using a compute-aware sizing heuristic. We compare it, under a matched protocol, with SinLlama, a continually pretrained Llama-3-8B adaptation for Sinhala, on the three text-classification benchmarks of the original SinLlama study (sentiment, news category, writing",
+   "date": "2026-12-28T17:58:45+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45261v1",
+   "title": "FlaxSpeaker: An Open-Source Speaker Verification Framework in JAX and Flax",
+   "summary": "FlaxSpeaker (v0.9.0) is an open-source speaker verification and diarization framework in JAX and Flax unifying multi-corpus and overlap-subtracted diarization audio ingestion, seven padding-mask-invariant sequence backbones, ten temporal pooling heads, ten metric and angular-margin training objectives, four trial scorers, multi-device jax.pmap training, end-to-end spectral speaker diarization, zero-config bundled score calibration, pure-builtin FP32/INT8 TFLite (single- and multi-window), and tr",
+   "date": "2026-12-28T17:58:42+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "audio, diariz"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45210v1",
+   "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+   "summary": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and closed-source systems. Among closed-source models, Gemini 3.8 Flash achieves the highest Indic accuracy (85.0%), followed by GPT-6 Luna (77.7%); among open-weight models, NemoChonk Flash leads (75.9%), fol",
+   "date": "2026-12-28T17:36:06+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45164v1",
+   "title": "Opinion as Prior: Supervised VA Prediction for DimASQP",
+   "summary": "Aspect-based sentiment analysis increasingly represents sentiment as continuous Valence-Arousal (VA) values rather than discrete polarity. In Dimensional Aspect Sentiment Quad Prediction (DimASQP), this raises the evaluation bar: the official Continuous F1 metric discounts every correctly extracted quadruplet by its VA error. Existing token-pair matrix extractors predict VA at token positions, which is misaligned with quadruplet-level evaluation and lets the opinion expression influence VA only ",
+   "date": "2026-12-28T17:12:36+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45094v1",
+   "title": "Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders",
+   "summary": "In automated English essay scoring, quadratic weighted kappa (QWK) with human scores remains the de facto standard for large language model (LLM) graders. However, QWK on unmodified essays does not reveal whether irrelevant text can inflate scores. Building on prior two-sided behavioral testing, we introduce the Construct Validity Margin (CVM), which compares score inflation from irrelevant edits against score drops from content degradation in units of single-human-rater noise. Evaluating eight ",
+   "date": "2026-12-28T16:18:22+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45092v1",
+   "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+   "summary": "Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead. Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive generation steps. However, code review operates on fixed code changes, requiring agents to gather and examine evidence across relevant code and dependencies in a breadth-first manner. To this end, we intro",
+   "date": "2026-12-28T16:17:43+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45073v1",
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chi",
+   "date": "2026-12-28T16:03:37+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45058v1",
+   "title": "Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?",
+   "summary": "When is it worth passing a request from a cheap classifier to a larger language model? We study this in SLMesh, where a TF-IDF classifier answers when confident and a prompted, untuned 7B or 8B model answers otherwise. The tasks are banking intents, weakness classes for vulnerability reports (CVEs) and licence categories. With thousands of labels the classifier was enough. In a pre-specified evaluation the mesh failed to beat it in all three tasks (reward gain +0.0010, -0.0002 and 0); as the cla",
+   "date": "2026-12-28T15:56:28+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45054v1",
+   "title": "Checkpoint Selection and Adaptation Dynamics in Singing Voice Conversion Banks",
+   "summary": "For a bank of singing voice converters, choosing among checkpoints saved by epoch 200 improved predicted singing quality more than extending training to epoch 500 and keeping the final model. We evaluated 22 checkpoints for each of 138 singers, selecting on development recordings and testing on performances by other singers. Among the original 96 singers, the mean SingMOS-Pro gain over epoch 200 was 0.007 points for the final model, 0.057 for selection among the first ten checkpoints and 0.081 f",
+   "date": "2026-12-28T15:54:58+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 2,
+     "why": "voice"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45053v1",
+   "title": "Separating Singer Initialization from Voice Matching in Few-Shot Singing Voice Conversion",
+   "summary": "In few-shot singing voice conversion, how much does matching voices add to the benefit of starting from a model trained on another singer? We studied 137 target singers using RVC v2. With 30 seconds of target vocals, adaptation from the closest available donor outscored generic initialization on SingMOS-Pro for 87 of 96 bank singers. It surpassed 200 epochs of training on the target's full collection for only 22. To isolate the effect of pairing, we adapted each of six eligible donors to each of",
+   "date": "2026-12-28T15:54:14+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "voice"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45034v1",
+   "title": "Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods",
+   "summary": "Large Language Models understand many low-resource languages to some extent but still struggle to generate them. Continual pre-training of instructed models narrows this gap for a single language, but extending one model to several languages still remains a challenge. Previous work has either studied merging alone or restricted itself to parameter-efficient training of small models evaluated only on benchmarks. Instead, we systematically compare merging, sequential, and joint adaptation under fu",
+   "date": "2026-12-28T15:44:00+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.45002v1",
+   "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+   "summary": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the program's performance, thereby automating the entire workflow from simulation setup to evaluation. I",
+   "date": "2026-12-28T15:23:02+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44975v1",
+   "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
+   "summary": "Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead their responses are concentrated on a few answers. We propose Energy Score POst-Training (ESPOT) to fine-tune LLMs to match the distribution of human responses to open-ended questions. The energy score bal",
+   "date": "2026-12-28T15:02:17+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44916v1",
+   "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+   "summary": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes, and apply it to three open-weight LLMs on a coding and a search benchmark. Rem",
+   "date": "2026-12-28T14:28:35+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44887v1",
+   "title": "Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
+   "summary": "Vision-language models (VLMs) increasingly serve as planners for embodied agents, translating natural language into physical actions, yet their safety is developed and evaluated almost exclusively in English. For an embodied agent a verbal refusal is not enough: BadRobot showed that a model can refuse a harmful request in words while still emitting the actions that carry it out. Whether action-level safety holds up across languages remains unexplored. We present SDT-Bench, the first image-ground",
+   "date": "2026-12-28T14:08:09+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44876v1",
+   "title": "OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws",
+   "summary": "Organizational contexts for large language model agents span heterogeneous sources, intricate role and access structures, and multi-domain tasks, yet existing long-context methods treat context as flat token sequences and overlook how organizational and task structure shape performance and cost. To study this systematically, we build OrgGrid, a controlled benchmark covering 84 organizational worlds, 2,688 tasks, and five context representations, and evaluate ten models to derive OrgLaw, empirica",
+   "date": "2026-12-28T14:01:24+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44868v1",
+   "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+   "summary": "Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned large language model (LLM) to a narrow set of harmful examples (via fine-tuning or in-context learning) induces broadly misaligned behaviour far beyond the source domain. The de-facto EM evaluation protocol relies on a proprietary LLM judge (most often GPT-4o). This makes the assessment costly and poorly reproducible. To address this limitation, we screen seven open-weight LLMs as candidate judges and fin",
+   "date": "2026-12-28T13:54:41+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, judge"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44854v1",
+   "title": "An Entity-Criterion-Action graph for cross-specialty SGLT2 inhibitor guidance: knowledge representation and clinical decision support",
+   "summary": "Objective. To represent SGLT2 inhibitor prescribing recommendations from Chinese and international guidance as a computable, provenance-preserving Entity-Criterion-Action (ECA) graph, and to test whether an ECA graph-based computer-interpretable guideline (GCIG) with deterministic rule execution yields reliable patient-level prescribing decisions. Methods. Recommendations from 21 Chinese and 4 international guidance documents were converted into a graph linking clinical entities, patient-state c",
+   "date": "2026-12-28T13:45:37+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44844v1",
+   "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+   "summary": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client assignment. We introduce MT-Marathon, a benchmark for agentic translation over long horizons. To our k",
+   "date": "2026-12-28T13:37:39+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44789v1",
+   "title": "Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning",
+   "summary": "Multilingual retrieval-augmented generation (RAG) integrates Web evidence across languages, but rerankers can prioritize passages written in the same language as the query. We investigate whether the same misinformation can exploit this preference to exert greater influence on RAG answers when distributed differently across languages. To isolate this effect, we introduce a controlled protocol that redistributes the same misinformation across languages while keeping the poisoning budget and clean",
+   "date": "2026-12-28T12:52:25+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "retrieval, rag"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44708v1",
+   "title": "How Conversations About Values Influence Choices in Language Models",
+   "summary": "Malleability of language model responses to values expressed by users can be a two-edged sword. It allows alignment with user preferences, but can also allow influence to extend beyond the issue currently being discussed. We investigate whether values expressed by a user carry influence into choices the model makes later, in separate contexts. In scripted conversations, users argue for one side of a value contrast for six turns, then engage in 0, 1, or 3 neutral turns, ending with forced-choice ",
+   "date": "2026-12-28T11:48:07+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44674v1",
+   "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+   "summary": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight systems from four model families (VITS, Chatterbox, Parler-TTS, and MMS-TTS), span",
+   "date": "2026-12-28T11:27:08+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, tts"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44666v1",
+   "title": "Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition",
+   "summary": "In few-shot learning, including N-way K-shot classification, there is limited research regarding acoustic event classification under realistic background noise conditions. In this paper, we propose two shot augmentation techniques towards noise-robust few-shot classification, along with a framework and a useful measure to quantify the performance of classification systems on N-way K-shot classification tasks under various noisy conditions. First, we apply multi-condition training to the support ",
+   "date": "2026-12-28T11:20:34+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44613v1",
+   "title": "Gradient-Guided Fine-Tuning",
+   "summary": "Supervised fine-tuning (SFT) trains language models to reproduce reference responses token by token, although different reasoning trajectories can support the same correct answer. We introduce Gradient-guided Fine-Tuning (GFT), a method for learning from reference solutions through task-relevant activation alignment. GFT generates a student response and replays both reference and student reasoning through the same model. Gradients of the reference-answer negative log-likelihood identify answer-s",
+   "date": "2026-12-28T10:32:26+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44586v1",
+   "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+   "summary": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely on static datasets, which may fail to capture the model's most quantization-sensitive features. In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes calibration data by optimizing prompts based on quantization feedback. Instead of r",
+   "date": "2026-12-28T10:07:07+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44570v1",
+   "title": "Show, Don't Just Attribute: Grounding Interpretability Scores in Human Edits",
+   "summary": "Token attribution methods assign importance scores to individual words to explain model predictions, and their heatmaps are increasingly trusted to guide downstream decisions, yet researchers rarely test whether these scores mirror actual human decision-making. In the context of complexity prediction, we introduce a behavioral benchmark using observed-edit plausibility to evaluate whether feature attributions prioritize words that humans naturally simplify over unedited text. Using a large colle",
+   "date": "2026-12-28T09:56:56+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44536v1",
+   "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
+   "summary": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory. Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance. Source-checking refiners do little for downstream use, while those that target downstream use depend on external queries, which are scarce, cover only part of the KB, and are seldom written to expos",
+   "date": "2026-12-28T09:27:25+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 2,
+     "why": "retrieval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44534v1",
+   "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+   "summary": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark better than rejected ones. In a preregistered study, we assembled scenario pairs from 6,641 of 7,776 attempts by two generators with three prompting methods. We ran agents on all pairs and compared accepted and rejected ones with a new referenc",
+   "date": "2026-12-28T09:18:17+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44511v1",
+   "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+   "summary": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions across presentation, content organization, interaction strategy, and affective r",
+   "date": "2026-12-28T08:53:46+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44510v1",
+   "title": "Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It",
+   "summary": "Distilling the chain-of-thought of a text-only language model into a vision-language model is a mainstream way to strengthen multimodal reasoning. Its two known side effects, worse perception and more hallucination, are accepted as the price of the reasoning gained. This judgment has never been tested: existing work reports only benchmark totals, which hide whether the gain is real and where the cost falls, and the tools behind these totals are themselves biased. We ask three questions: Is the g",
+   "date": "2026-12-28T08:53:36+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "benchmark, hallucinat"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44492v1",
+   "title": "Effect of Class Order on Overlapping Entity Types in Zero-shot NER",
+   "summary": "Zero-shot named entity recognition (NER) models typically receive all entity classes in one input, in which they should appear in some order in input. However, the effect of class order has rarely been measured. We evaluate 9 models, both generation-based and span scoring, on the same eight class orders over the five domains of CrossNER. Results show that the best and worst orders differ by up to 10.3 F1, and the label changes are concentrated in overlapping pairs such as Person and Politician: ",
+   "date": "2026-12-28T08:37:34+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44447v1",
+   "title": "The First One Cycle: Language-Based Battery Cycle Life Prediction",
+   "summary": "We introduce domain chain-of-thought (domain-CoT)-as-Prefix for predicting battery cycle life with LLMs. It uses chain-of-thought reasoning and incorporates battery domain knowledge. Accurately predicting cycle life using the first few cycles is a challenging task and more so using only the first one cycle. We demonstrate model performances using only the first one cycle and 13 features in comparative analysis of different sizes of LLMs across 8 closed and open models using the 2 test sets from ",
+   "date": "2026-12-28T08:17:11+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44445v1",
+   "title": "Video LLMs Can Read a Wall Clock but Cannot Run a Stopwatch: How Duration Priors Override Timestamp Grounding",
+   "summary": "Video Large Language Models (Video LLMs) pair visual frames with symbolic timestamps or temporal embeddings to ground reasoning in physical time. Evaluating nine open-weight models (2B-27B across three families, including reinforcement-learned Time-R1-7B), we uncover a sharp dissociation: explicit-timestamp models read a wall clock reliably, scaling total duration ($E_t = 0.91\\text{--}1.02$) and event midpoints ($E_t = 0.79\\text{--}0.97$) linearly with timestamps, but fail to run a stopwatch for",
+   "date": "2026-12-28T08:14:28+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44427v1",
+   "title": "SABER: Hierarchical Macro-to-Micro 2D Sprite Animation via Programmatic Block Editing and Palette-Aligned Pixel Refinement",
+   "summary": "2D pixel-art sprite animation is essential to 2D game development, yet frame-by-frame hand-drawing scales poorly for growing indie teams. To improve indie art production, we train models to animate an artist-approved initial frame from a text motion prompt. Existing methods face trade-offs: rigging limits non-rigid motion, 3D-to-2D pixelation adds overhead, and diffusion can drift in palette and alpha. We present SABER, a macro-to-micro framework that recasts sprite animation as vision-language ",
+   "date": "2026-12-28T07:51:59+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44412v1",
+   "title": "MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages",
+   "summary": "Healthcare standards vary across jurisdictions, and the same clinical case may warrant different decisions depending on where care is delivered. This poses a challenge for large language models (LLMs) serving users across regions, particularly when the language of a medical query does not reflect the patient's place of care. We introduce MedGlocal-Bench, a Chinese-English benchmark for global-local adaptation in medical AI. Developed in collaboration with eight practicing physicians from Grade A",
+   "date": "2026-12-28T07:38:44+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44395v1",
+   "title": "Shortcut Learning Across Recurrent Depths in Language Models",
+   "summary": "Looped language models allow additional computation at inference time by repeatedly applying a shared set of parameters. While increasing computational depth can improve reasoning performance, its effect on how models interpret information in a prompt remains less understood. We study how fine-tuning shapes the reliance of looped language models on superficial features of their inputs and find that models with nearly identical accuracy under standard evaluation can differ substantially in whethe",
+   "date": "2026-12-28T07:22:37+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44382v1",
+   "title": "PolySync: LLM-Agent-Driven Polypropylene Scheduling System",
+   "summary": "Scheduling in polypropylene production is commonly formulated as a mixed-integer linear programming (MILP) problem and solved with mature solvers. Daily use is still difficult: a rush order, an unplanned outage, or a price move requires an engineer to change the data and rerun the script, so a planner cannot act on the scenario directly, while letting a large language model (LLM) generate or edit the model makes results hard to reproduce and leaves process regulations unprotected. This study pre",
+   "date": "2026-12-28T07:14:12+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44378v1",
+   "title": "CreativitySuite: A Comprehensive Framework for Benchmarking Creativity in Large Language Models",
+   "summary": "Creativity is widely regarded as a general capability of intelligence, but its evaluation in large language models (LLMs) remains fragmented across domains and often conflates effectiveness with originality. We operationalize the standard definition of creativity through response-level quality and novelty, together with task-level creative space. Controlled experiments demonstrate that separate evaluation of quality and novelty improves the consistency and reference agreement of quality judgment",
+   "date": "2026-12-28T07:12:44+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44355v1",
+   "title": "Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations",
+   "summary": "In systems that record meetings, people who did not attend read a transcript produced by automatic speech recognition (ASR) and act on it. For these readers, errors are not equally serious: a missing filler rarely does harm, while a flipped negation tells them the opposite of what was said. Error rates, the most widely used measure, nevertheless count every error equally. We examine whether automatic ways of measuring the severity of errors agree with the judgment of Japanese readers. We prepare",
+   "date": "2026-12-28T06:55:29+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 5,
+     "why": "speech, asr, transcri"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44300v1",
+   "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "summary": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a downstream learner over episodic memory alone. We introduce NormGenesis-Evo, an auditable longitudinal generation framework pairing an evidence-linked API engi",
+   "date": "2026-12-28T05:57:31+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "transcri"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44254v1",
+   "title": "TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models",
+   "summary": "Tables organize information through two-dimensional row-column structures, whereas large language models (LLMs) process one-dimensional token sequences. Existing table understanding methods typically linearize tables using predefined serialization strategies. However, direct full-table serialization may disperse structurally related cells and their headers across long sequences, while a single fixed cell order may fail to generalize across tables with diverse structures. We conduct controlled ex",
+   "date": "2026-12-28T04:56:47+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.44178v1",
+   "title": "Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation",
+   "summary": "Reverberation is a major factor that degrades speech quality, intelligibility, and downstream automatic speech recognition (ASR) performance in indoor speech communication and indoor human-machine interaction systems. For speech dereverberation, this paper proposes VING, a variational Bayesian inference (VBI) approach with multi-aspect neural guidance. Specifically, a probabilistic signal model is formulated under the convolutive transfer function (CTF) approximation, and the clean speech signal",
+   "date": "2026-12-28T03:26:12+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, asr"
+    }
+   }
+  },
+  {
    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
    "title": "crewAIInc/crewAI: 1.15.56",
    "summary": "What's Changed Features Add model notes under LLM list items. Add individual settings for models in the LLM object. Bug Fixes Fix project files from replacing NumPy and other libraries during deployment checks. Harden create_model_from_schema against untrusted schemas. Fix SeleniumScrapingTool to send cookies only to its own site. Ensure a planned chat turn retains its tool results and can utilize earlier results. Documentation Update snapshot and changelog for v1.15.55. Contributors Vidit Ostwa",
@@ -70,6 +1151,29 @@
    }
   },
   {
+   "url": "https://arxiv.org/abs/2612.43705v1",
+   "title": "CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model",
+   "summary": "Speech separation (SS) and target speaker extraction (TSE) share the goal of disentangling overlapping speakers, motivating unified modeling. However, existing unified systems either extend acoustically driven separation backbones with speaker-selection mechanisms, tying source attribution to acoustic evidence, or use single-stream language-model generation that requires repeated inference for multi-speaker SS without explicit cross-stream coordination. We introduce CoReSep, a unified SS and TSE",
+   "date": "2026-12-27T15:42:26+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "summary": "",
@@ -77,6 +1181,75 @@
    "source": "Google DeepMind",
    "company": "Google DeepMind",
    "section": "models",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.43503v1",
+   "title": "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations",
+   "summary": "Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody drove the prediction. We find that, in the models we audit, hearing emotional delivery, responding when its pitch and energy are flattened, and reporting it are different things. Our matched audit compares text-only input, original audio, prosody-preserving resynthesis, and pitch- and e",
+   "date": "2026-12-27T12:24:29+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "faithful"
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, audio"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.43485v1",
+   "title": "Learning Progressive Frame Compression in Speech Encoders",
+   "summary": "Speech encoders process long sequences of audio frames, making inference costly even for relatively small models. Neighbouring frames often carry redundant information, and as representations become contextualised across layers, even initially informative frames may become redundant. We investigate learned frame compression in pretrained speech encoders. We progressively shorten the sequence by either pruning individual frame representations or merging neighbouring ones. We train these decisions",
+   "date": "2026-12-27T12:08:25+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, audio"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.43276v1",
+   "title": "SynthASD: Synthetic Data Generation and Selection for Anomalous Sound Detection",
+   "summary": "Anomalous sound detection (ASD) aims to determine whether a machine is operating normally from its sounds, supporting condition monitoring and predictive maintenance in industrial settings. Because machine faults are rare and diverse, ASD systems are typically trained only on normal recordings. These recordings are often scarce and unevenly distributed across operating conditions, so some conditions are represented by very few samples. A detector trained on such data may misclassify normal sound",
+   "date": "2026-12-27T06:30:30+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
    "roles": {
     "agent": {
      "score": 0,
@@ -112,6 +1285,121 @@
     "voice": {
      "score": 0,
      "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.42954v1",
+   "title": "StreamFlowTSE: Flow-Based Streaming Target Speaker Extraction with Role-Aware History Conditioning",
+   "summary": "Streaming target speaker extraction (TSE) isolates an enrolled speaker causally from overlapping speech and background noise. While generative models improve perceptual quality over discriminative extractors, existing streaming codec language models often degrade in intelligibility and recognition accuracy on short chunks, whereas flow-based extractors remain limited to offline processing. We propose StreamFlowTSE, a streaming rectified-flow framework that directly refines buffered complex mixtu",
+   "date": "2026-12-26T17:47:08+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.42632v1",
+   "title": "SpeechScript: Text-to-Speech as Program Generation",
+   "summary": "We present SpeechScript, which casts text-to-speech synthesis as program generation. Our approach separates the acoustic properties that a language model must predict from those that a synthesizer can compute. Using only its original vocabulary, a 0.8B-parameter text-only language model writes a human-readable program with interpretable acoustic controls. The model first plans the timing and pitch of the entire utterance, then specifies source levels and formant frequencies for each phone. A dif",
+   "date": "2026-12-26T08:16:07+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.42612v1",
+   "title": "Diagnosing and Mitigating the Intonation Bottleneck in Semantic Audio Tokens",
+   "summary": "The same words can express different focus or distinguish a statement from a question, yet these intonational contrasts can become much less accessible in semantic audio tokens. We investigate this bottleneck and introduce Hybrid Meaning Contrastive Semantic Tokenization (MCST), a controlled intervention at the semantic quantizer. A small adapter learns from triplets with the same word in which tune similarity conflicts with speaker similarity. Continuous and soft codeword contrastive losses, co",
+   "date": "2026-12-26T07:44:09+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "audio"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41906v1",
+   "title": "Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech",
+   "summary": "Real-world multi-talker automatic speech recognition (MT-ASR) remains an open challenge. Hypothesis clustering and merging (HCM) has shown strong promise for MT-ASR for simulated mixtures, but prior work has not adapted HCM to real-world speech mixtures due to the requirement of unmixed single-speaker sources during training. Furthermore, training on multiple real-world corpora is necessary to cover a wide range of speakers and acoustic environments. However, differences in recording conditions,",
+   "date": "2026-12-25T07:55:29+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, asr"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41905v1",
+   "title": "Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR",
+   "summary": "Multi-talker automatic speech recognition (MT-ASR) is a key frontend for conversation analysis. Among end-to-end MT-ASR paradigms, Hypothesis Clustering and Merging (HCM) has empirically outperformed permutation-invariant training and serialized output training, by decoding an overcomplete set of speaker-conditioned hypotheses and merging them via clustering. However, its reliance on a large number of separate decoding passes makes inference costly. Naively reducing those passes degrades accurac",
+   "date": "2026-12-25T07:54:42+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, asr"
     }
    }
   },
@@ -7635,132 +8923,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4",
-   "title": "explodinggradients/ragas: v0.4.4",
-   "summary": "This release restores a working install, fixes a published security vulnerability, and makes Ragas work again with current OpenAI and Anthropic models. pip install -U ragas Highlights import ragas works again. A fresh install pulled in langchain-community 0.4, which removed the VertexAI modules Ragas imported at start-up, so the import failed with ModuleNotFoundError . Those imports are now optional. ( #2956 ) Security fix for multimodal metrics ( CVE-2026-6587 ). See the security section below.",
-   "date": "2026-11-14T03:06:20+00:00",
-   "source": "explodinggradients/ragas",
-   "company": "explodinggradients",
-   "section": "evals",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 2,
-     "why": "rag"
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-29T01:54:21.596101+00:00"
+   "last_success": "2026-12-29T15:00:18.200194+00:00"
   }
  },
- "run": "2026-12-29T01:54:21.596101+00:00"
+ "run": "2026-12-29T15:00:18.200194+00:00"
 }
