@@ -1,6 +1,52 @@
 {
  "items": [
   {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.5",
+   "title": "Arize-ai/phoenix: arize-phoenix-otel: v0.17.5",
+   "summary": "0.17.5 (2026-12-28) Bug Fixes otel: emit file-endpoint credential warning in register and span processors ( #19144 ) ( f0e7077 ) otel: preserve env client headers when register gets api_key ( #19231 ) ( f65a1b4 ) Documentation state the Python 3.11 minimum on installation surfaces ( #19137 ) ( 55b7789 )",
+   "date": "2026-12-28T21:40:23+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0",
+   "title": "Arize-ai/phoenix: arize-phoenix: v23.4.0",
+   "summary": "23.4.0 (2026-12-28) Features cli: show supported fields and formats in px profile edit ( #19071 ) ( b366d79 ) Bug Fixes cost: update built-in model token prices ( #19140 ) ( 281badc ) cost: update built-in model token prices ( #19197 ) ( 562938e ) cost: update built-in model token prices ( #19207 ) ( 271cfbc ) cost: update built-in model token prices ( #19238 ) ( 43dc583 ) Documentation state the Python 3.11 minimum on installation surfaces ( #19137 ) ( 55b7789 )",
+   "date": "2026-12-28T18:37:46+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
    "title": "crewAIInc/crewAI: 1.15.56",
    "summary": "What's Changed Features Add model notes under LLM list items. Add individual settings for models in the LLM object. Bug Fixes Fix project files from replacing NumPy and other libraries during deployment checks. Harden create_model_from_schema against untrusted schemas. Fix SeleniumScrapingTool to send cookies only to its own site. Ensure a planned chat turn retains its tool results and can utilize earlier results. Documentation Update snapshot and changelog for v1.15.55. Contributors Vidit Ostwa",
@@ -7612,132 +7658,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://github.com/vibrantlabsai/ragas/releases/tag/v0.4.4rc1",
-   "title": "explodinggradients/ragas: v0.4.4rc1",
-   "summary": "This is a release candidate for 0.4.4. It restores a working install, fixes a published security vulnerability, and makes Ragas work again with current OpenAI and Anthropic models. Please try it and report anything that breaks before the final release. pip install --pre ragas==0.4.4rc1 Highlights import ragas works again. A fresh install pulled in langchain-community 0.4, which removed the VertexAI modules Ragas imported at start-up, so the import failed with ModuleNotFoundError . Those imports ",
-   "date": "2026-11-13T21:20:26+00:00",
-   "source": "explodinggradients/ragas",
-   "company": "explodinggradients",
-   "section": "evals",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 2,
-     "why": "rag"
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-28T16:39:29.143991+00:00"
+   "last_success": "2026-12-29T01:54:21.596101+00:00"
   }
  },
- "run": "2026-12-28T16:39:29.143991+00:00"
+ "run": "2026-12-29T01:54:21.596101+00:00"
 }
