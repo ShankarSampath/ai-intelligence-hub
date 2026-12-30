@@ -9964,103 +9964,103 @@
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T06:26:43.756359+00:00"
+   "last_success": "2026-12-30T19:32:16.679047+00:00"
   }
  },
- "run": "2026-12-30T06:26:43.756359+00:00"
+ "run": "2026-12-30T19:32:16.679047+00:00"
 }
