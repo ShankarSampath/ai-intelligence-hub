@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+   "title": "livekit/agents: livekit-agents@1.9.8",
+   "summary": "New providers and models BreezeBlue : New TTS plugin using Breeze TTS 2.6 for bidirectional streaming speech. Mistral : Adds Voxtral 3.1 TTS ( voxtral-mini-tts-3-1 ). OpenAI : Adds Realtime TTS with gpt-realtime-2.1-mini . Security Threaded job logs : Fixes early logs from concurrent jobs being uploaded under other jobs\u2019 rooms; each job now uploads only its own early logs, once. Breaking changes AWS : Nova Sonic 1 support, with_nova_sonic_1() , and SONIC1_VOICES are removed. Move to Nova 2 or 2.",
+   "date": "2026-12-31T19:42:52+00:00",
+   "source": "livekit/agents",
+   "company": "livekit",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, tts"
+    }
+   }
+  },
+  {
    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.29.0",
    "title": "Arize-ai/phoenix: @arizeai/phoenix-cli@1.29.0",
    "summary": "Minor Changes b366d79 : px profile edit now opens the editor with every supported profile field, set to null when the profile doesn't set it, and prints what each field is for before opening the editor. A profile made with a bare px profile create no longer opens as {} . Fields left null are unset on save. OAuth tokens from px auth login are no longer shown in the editor and are kept on save, including tokens another px process refreshed while the editor was open. Changing or unsetting the profi",
@@ -1078,6 +1101,29 @@
     "voice": {
      "score": 2,
      "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "summary": "",
+   "date": "2026-12-30T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
     }
    }
   },
@@ -10740,270 +10786,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-   "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-   "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It\u2019s a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. The post TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient appeared first on Microsoft Research .",
-   "date": "2026-11-16T17:01:35+00:00",
-   "source": "Microsoft Research",
-   "company": "Microsoft",
-   "section": "research",
-   "roles": {
-    "agent": {
-     "score": 2,
-     "why": "agent"
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-   "title": "Broadening access to AI for scientists",
-   "summary": "We\u2019re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-   "date": "2026-11-16T17:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/strengthening-online-child-safety",
-   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-   "date": "2026-11-16T17:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/science-at-the-frontier",
-   "title": "Science at the Frontier: How scientists use ChatGPT",
-   "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-   "date": "2026-11-16T12:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/business/customer-stories/revolut",
-   "title": "How Revolut raises ambition without lowering the bar",
-   "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30\u201360%, scale financial crime investigations, and innovate without compromising security.",
-   "date": "2026-11-16T09:30:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/lvmh-media-division-partnership",
-   "title": "LVMH\u2019s Media Division announces strategic partnership with OpenAI",
-   "summary": "LVMH\u2019s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-   "date": "2026-11-16T09:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-   "title": "Our first phase of embedded assessments",
-   "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-   "date": "2026-11-16T08:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 2,
-     "why": "eval"
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-31T06:21:45.088818+00:00"
+   "last_success": "2026-12-31T19:50:52.949010+00:00"
   }
  },
- "run": "2026-12-31T06:21:45.088818+00:00"
+ "run": "2026-12-31T19:50:52.949010+00:00"
 }
