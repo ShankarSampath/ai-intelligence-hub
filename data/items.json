@@ -1,6 +1,1087 @@
 {
  "items": [
   {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.29.0",
+   "title": "Arize-ai/phoenix: @arizeai/phoenix-cli@1.29.0",
+   "summary": "Minor Changes b366d79 : px profile edit now opens the editor with every supported profile field, set to null when the profile doesn't set it, and prints what each field is for before opening the editor. A profile made with a bare px profile create no longer opens as {} . Fields left null are unset on save. OAuth tokens from px auth login are no longer shown in the editor and are kept on save, including tokens another px process refreshed while the editor was open. Changing or unsetting the profi",
+   "date": "2026-12-30T23:22:38+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.3.0",
+   "title": "Arize-ai/phoenix: @arizeai/phoenix-client@8.3.0",
+   "summary": "Minor Changes 9e6eb96 : Render MUSTACHE prompts with the mustache library so they match the Phoenix server. Dotted names such as {{ input.query }} now read nested values, so pass { input: { query: \"hello\" } } instead of a flat { \"input.query\": \"hello\" } key. Sections, inverted sections, and comments now render, a value that contains {{...}} is no longer rendered as a template, and partials render as empty strings. {{{ name }}} now inserts the value instead of staying literal text. A template rea",
+   "date": "2026-12-30T23:22:35+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-otel%403.1.3",
+   "title": "Arize-ai/phoenix: @arizeai/phoenix-otel@3.1.3",
+   "summary": "Patch Changes 52596b1 : Raise the @arizeai/openinference-vercel dependency floor to 3.3.8.",
+   "date": "2026-12-30T23:22:32+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.10.0",
+   "title": "Arize-ai/phoenix: @arizeai/phoenix-evals@2.10.0",
+   "summary": "Minor Changes 9d85306 : Report decision-model classifications with the DECISION evaluation kind. A ClassificationEvaluator backed by a decision model ( isDecisionModel ) previously inherited kind: \"LLM\" , so its annotations logged to Phoenix as annotatorKind: \"LLM\" , indistinguishable from an LLM judge. The kind is now derived from the judge type at construction \u2014 \"DECISION\" for a decision model, \"LLM\" otherwise \u2014 and EvaluationKind gains the \"DECISION\" member. This requires a Phoenix server tha",
+   "date": "2026-12-30T23:22:29+00:00",
+   "source": "Arize-ai/phoenix",
+   "company": "Arize-ai",
+   "section": "evals",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, judge"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.49111v1",
+   "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+   "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at loop 4, some remain accessible at loop 1. We observe uneven forgetting across l",
+   "date": "2026-12-30T18:50:05+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.49102v1",
+   "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+   "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their f",
+   "date": "2026-12-30T18:47:00+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.49083v1",
+   "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+   "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first inf",
+   "date": "2026-12-30T18:41:28+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.49062v1",
+   "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
+   "summary": "Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-associated latent states appear and which internal concepts contribute to the behavior. We introduce CTA, a framework that provides audit evidence for long-form generation through concept ",
+   "date": "2026-12-30T18:36:41+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.49058v1",
+   "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+   "summary": "Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithmetic program from the released solved instances, ships only components that reproduce every released gold value, and checks components on unlabelled draws against reference programs for the stated calc",
+   "date": "2026-12-30T18:34:34+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.49042v1",
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first opt",
+   "date": "2026-12-30T18:24:34+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48987v1",
+   "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+   "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore ",
+   "date": "2026-12-30T17:56:30+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48948v1",
+   "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+   "summary": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $\u03c4$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough. On BFCL, a look th",
+   "date": "2026-12-30T17:37:30+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48925v1",
+   "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+   "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all",
+   "date": "2026-12-30T17:30:08+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48919v1",
+   "title": "SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays",
+   "summary": "Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality. In such applications, speech enhancement must suppress interfering speakers while retaining the spatial information required for accurate spatial reproduction. This becomes particularly challenging in low-SNR, multi-speaker conditions, where audio-only enhancement methods stru",
+   "date": "2026-12-30T17:27:56+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 4,
+     "why": "speech, audio"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48917v1",
+   "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+   "summary": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala. Five open-weight LLMs were tested under a direct cond",
+   "date": "2026-12-30T17:26:34+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48915v1",
+   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+   "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individua",
+   "date": "2026-12-30T17:25:50+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48894v1",
+   "title": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
+   "summary": "Structured reconstruction of born-digital scientific documents requires semantic judgment over reading order, tables, equations, and citations, even though most target content already resides in the source. Asking multimodal language models to jointly perform adjudication and verbatim serialization couples distinct failure modes, causing omissions, numeric drift, and malformed markup. We study a model-agnostic output interface that separates these responsibilities: the model expresses decisions ",
+   "date": "2026-12-30T17:14:03+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48887v1",
+   "title": "What Must an Agent Remember to Undo Its Work?",
+   "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit, it replays the later requests using those alternatives and returns a repair only if every replay yields the same workbook. On 32 held-out histories generated by a large language model, this rule produc",
+   "date": "2026-12-30T17:10:46+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48866v1",
+   "title": "ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language",
+   "summary": "Vision-language systems for emotion are typically built and evaluated on the assumption that an image evokes the same feelings in every culture. However, the same painting can be received positively by all of its English annotators and by none of its Swahili ones, so models trained predominantly on Western annotations risk misreading emotion for much of the world's population. In this work, we introduce ArtEmotion-28, a benchmark that tests this assumption with emotional responses to the same pa",
+   "date": "2026-12-30T16:59:19+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48826v1",
+   "title": "Beyond Prompt Activations: Steering Language Models with Completion Trajectories",
+   "summary": "Supervised activation steering controls a language model post hoc by adding to its hidden states a concept direction learned from labeled training data. While standard methods learn from input prompts labeled by whether they invoke the concept, we study learning directions from matched concept-expressing and neutral model completions, which expose how the target behavior is expressed during generation. We find that learning concept directions from completions consistently outperforms prompt supe",
+   "date": "2026-12-30T16:44:22+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48821v1",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast pol",
+   "date": "2026-12-30T16:41:39+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "trace"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48820v1",
+   "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
+   "summary": "Scientific discovery depends on high-quality ideation targeting open knowledge gaps. Yet as literature expands, conventional search over unstructured collections narrows exploration, especially for AI research agents that must repeatedly synthesize fragmented sources within finite context windows. Here we introduce FrontierScholar, a hierarchical literature wiki that shifts agents from paper-centric retrieval to knowledge-centric exploration. Offline, it distills papers into structured pages, or",
+   "date": "2026-12-30T16:40:34+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 2,
+     "why": "retrieval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48804v1",
+   "title": "Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil",
+   "summary": "A content moderation model can fail in two distinct ways: overlooking harmful content in a low-resource language and falsely flagging harmless colloquial speech. Yet existing evaluations rarely disentangle language from register. We manually curate a parallel Tamil-English dataset of 12,160 two-turn conversations across seven toxic categories. Toxicity, language, and register are independently varied across matched English and Tamil versions, in formal and colloquial registers, so the effects of",
+   "date": "2026-12-30T16:36:16+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48768v1",
+   "title": "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
+   "summary": "Language models keep their weights fixed after pretraining and cannot absorb new documents on their own. Continued fine-tuning and weight editing risk overwriting earlier skills and leave traces after deletion, and standard retrieval systems store readable text beside large dense indexes and external rerankers. Here we separate query routing and native reranking from payload storage to test how much performance comes from neural weights and how much comes from the surrounding index. Simeron Reca",
+   "date": "2026-12-30T16:20:24+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "memory"
+    },
+    "eval": {
+     "score": 4,
+     "why": "retrieval, trace"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48760v1",
+   "title": "Do Language Models Read Earnings News Correctly? Ranking Reversals in Financial Sentiment Scores",
+   "summary": "Reported earnings were higher than forecast. Equivalently, the forecast was lower than reported earnings. Does a language model rank this beat above a miss under both descriptions? We evaluate six models on 3,600 synthetic sentences. When the subject changes from reported earnings to the forecast, the ranking under a news prompt reverses in 152 of 160 short comparisons for ChronoBERT and all 160 for ChronoGPT. Yet a model can respond correctly to which quantity is higher and still reverse the ra",
+   "date": "2026-12-30T16:15:31+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48750v1",
+   "title": "BVV-TKN: Corpus-Free Synthesis of Specialized Multilingual BPE Tokenizers",
+   "summary": "Published language model tokenizers encode structural information acquired during large-scale vocabulary construction. We investigate whether this information can be reused to synthesize multilingual byte-level Byte Pair Encoding (BPE) tokenizers without access to the original training corpora or additional frequency-based tokenizer training. We analyze 19 published tokenizer artifacts representing 13 distinct canonical byte vocabularies. Their union contains 591,902 unique byte sequences, where",
+   "date": "2026-12-30T16:12:09+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48746v1",
+   "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+   "summary": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work treats CoT traces in task-specific ways, without a shared formal account of what they are or how they compose and support inference. We argue that probabilistic programs -- ordinary programs extended with stochastic choic",
+   "date": "2026-12-30T16:10:28+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 4,
+     "why": "eval, trace"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48743v1",
+   "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
+   "summary": "Quantized GGUF checkpoints are widely used to deploy open-weight large language models (LLMs), yet single-stream autoregressive decoding remains memory-bandwidth-bound by per-token weight reads. Speculative decoding amortizes this cost across candidate blocks, but on modern hybrid architectures, parallel multi-row verification can alter floating-point reductions and corrupt in-place recurrent states upon draft rejection, silently changing outputs. To address this limitation, we present GGUFlash,",
+   "date": "2026-12-30T16:09:42+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48737v1",
+   "title": "OpenPerspectiveAPI: Open Distillations of the Perspective API",
+   "summary": "Perspective API (P-API) has long served as a standard tool for measuring toxicity and other conversational attributes in text, but it is a closed service and is scheduled to shut down at the end of 2026. We present OpenPerspectiveAPI (OpenP-API), an open model distilled from P-API that predicts 20 of its attributes: 6 toxicity attributes in all 18 languages that P-API supports, and 2 sexual/romantic, 7 bridging, and 5 divisive attributes in English, the only language in which P-API provides them",
+   "date": "2026-12-30T16:07:51+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48709v1",
+   "title": "Cache Once, Adapt Loops in Looped Diffusion Language Models",
+   "summary": "Looped diffusion language models run a shared block of layers for several loops within each denoising step. Their default decoder restarts the loops at every step and keeps a cache for every loop, although consecutive steps differ by only a few tokens. We find that the remedy of autoregressive looped models, fewer loops reading the deepest cache, fails here: tokens restarted from noise gain much less from that cache than tokens continuing from the previous step, and may even be harmed. We theref",
+   "date": "2026-12-30T15:57:52+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48673v1",
+   "title": "\"No Errors Found\": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors",
+   "summary": "Large language models (LLMs) are proposed as a second check for errors in clinical notes, and health systems that keep patient data on site need open-weight models. Benchmarks omit the author, signature and review status that accompany a note in deployment. In a controlled experiment, only an uninformative metadata header varied; text, task and model were fixed. Signal detection theory separated discrimination (telling erroneous from correct text) from the criterion (readiness to flag), and a fa",
+   "date": "2026-12-30T15:37:47+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "benchmark"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48633v1",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route b",
+   "date": "2026-12-30T15:23:16+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48600v1",
+   "title": "From Mind to Action: Reinforcement Fine-Tuning based E-commerce Customer Behavior Prediction with Theory of Mind",
+   "summary": "Theory of Mind (ToM), the ability to infer and attribute mental states of others, is a fundamental aspect of human cognition and decision-making. In e-commerce environments, understanding customer mental states is essential for supporting diverse tasks including recommendation and sentiment analysis. However, existing approaches largely rely on task-specific architectures and shallow behavioral patterns, overlooking the structured mental-state reasoning that underlies customer decisions. To addr",
+   "date": "2026-12-30T15:04:50+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48581v1",
+   "title": "Deterministic Verification of Language-Model Incident Reports in Video Analytics",
+   "summary": "Language models increasingly turn the events detected by video analytics into written reports, but they can state events that never occurred. This paper presents a framework in which every statement of an incident report is checked against recorded data. A detector and a tracker turn video into a structured event log, a language model writes the report as claims that cite a track and a time interval, and a deterministic two-sided verifier removes unsupported claims, replaces sentences that do no",
+   "date": "2026-12-30T14:55:01+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48565v1",
+   "title": "Same Event, Different National Images: National Bias in LLM-Generated News",
+   "summary": "National image shapes a country's international reputation and relations, and news coverage plays a central role in its construction. As large language models (LLMs) increasingly contribute to news production, national image bias in their reporting warrants systematic study. Real-world news confounds country identity with event characteristics, making such bias difficult to isolate. Whether direct questioning captures this bias also remains unclear. We construct NICE (National Identity Counterfa",
+   "date": "2026-12-30T14:48:28+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48564v1",
+   "title": "Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits",
+   "summary": "Large language models (LLMs) have been demonstrated to solve many graph problems on small-scale inputs, yet accuracy drops rapidly as graphs grow. Existing LLM-based systems sidestep this barrier with external tools or multi-agent workflows, leaving open where reasoning fails inside the model. Investigating LLMs across scales and architectures, we identify two bottlenecks: (1) information access in attention and long-context KV readout, and (2) state maintenance in tracking intermediate states v",
+   "date": "2026-12-30T14:48:27+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48556v1",
+   "title": "Binary Attention: Towards Computationally Efficient Large Language Models",
+   "summary": "Self-attention is the core mechanism of the Transformer architecture, upon which most modern Large Language Models (LLMs) are built. However, standard self-attention exhibits high time and memory complexity, particularly for long input sequences. Pairwise dot-product computations between Query and Key vectors primarily determine the time complexity of standard self-attention. These computations capture the relationships between tokens in an input sequence. My research is based on the hypothesis ",
+   "date": "2026-12-30T14:42:33+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "memory"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48549v1",
+   "title": "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
+   "summary": "During language model fine-tuning, the errors made when predicting the effect of one training step can help predict the next. However, an important question remains unresolved. Do these errors contain information about how the model is learning, or do they partly reflect how learning is measured? Distinguishing these possibilities is essential because both can improve apparent prediction accuracy. We investigate this question across 195 short fine-tuning runs involving three language models. We ",
+   "date": "2026-12-30T14:39:37+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48515v1",
+   "title": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
+   "summary": "In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer. Composer, an automated inference harness, converts multimodal user requests into model-specific style prompts and structured lyrics, and optionally generates, verifies, and corrects ABC scores for melodic refinement. Producer is an autoregressive text-to-music model that uses continuous music representations to avoid quantization-induced loss of fine-grained acoustic d",
+   "date": "2026-12-30T14:18:34+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48467v1",
+   "title": "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
+   "summary": "Edge agent workbenches and local-first knowledge tools must route user requests across dynamic workflow menus, guard out-of-distribution (OOD) inputs, and support hybrid document recall under tight CPU latency and memory budgets. Single-pass causal-LM routers (e.g., an 800M Q5_K_M model, 568.3 MiB) incur 2.3 s median CPU latency due to O(K) cross-encoding, while loading an unpruned 250k-token multilingual tokenizer alone consumes 278.3 MiB RSS. We present SphereRoute-Nano, a CPU-native bilingual",
+   "date": "2026-12-30T13:48:59+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 4,
+     "why": "agent, memory"
+    },
+    "eval": {
+     "score": 2,
+     "why": "retrieval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48449v1",
+   "title": "Language Models Remember What They Are Trained to Hide",
+   "summary": "Can two language models give identical answers across multiple query forms after an edit yet still retain different information about their earlier training? We train paired models from identical weights on opposite randomized assignments of synthetic facts, then impose an externally trained refusal or replacement policy. After a local replacement, both models return to their respective prior answers on 41.5% (239/576) of paired direct evaluations for Meta-Llama-3.1-8B and 21.0% (121/576) for Qw",
+   "date": "2026-12-30T13:35:17+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 2,
+     "why": "eval"
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48413v1",
+   "title": "Same Transcript, Different Feedback: How Audio Language Models Correct Learners' Spoken French",
+   "summary": "Audio language models (ALMs) increasingly support language tutoring, yet they can give conflicting feedback even when they faithfully transcribe the same learner error. We introduce ParleFix, a spoken French benchmark comprising 476 learner recordings and 1,100 synthetic recordings across six error categories. Evaluating seven ALMs across two interaction formats, we uncover a discrepancy between conventional evaluation metrics and successful correction. All seven models improve their reference e",
+   "date": "2026-12-30T13:10:03+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 5,
+     "why": "eval, benchmark, faithful"
+    },
+    "voice": {
+     "score": 4,
+     "why": "audio, transcri"
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48396v1",
+   "title": "Continual In-Domain Pre-training of Transformers to solve domain-specific NLP Tasks",
+   "summary": "In this thesis, we hypothesize that optimal performance on domain-specific NLP tasks requires tailored domain-adaptation techniques rather than simple fine-tuning. While standard domain adaptation addresses domain shift, it falls short in Customer Support, Scientific Papers, and Law due to scarce annotated data and the need for structured domain knowledge. This thesis develops novel in-domain pre-training techniques for these settings. First, we build EMQAP, an automated question answering syste",
+   "date": "2026-12-30T13:01:26+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48324v1",
+   "title": "Learning from Failures: Verified Edit Distillation for Diffusion Language Models",
+   "summary": "Post-training of diffusion language models usually trains the model to reconstruct a complete correct response. Learning from a correction of the model's own failed output is harder, because the correction usually differs from the failure in length. Standard masked SFT supervises tokens at fixed positions, so it must treat the correction as a whole new response and cannot express which tokens to keep and which to change. We propose Verified Edit Distillation (VEDI), a post-training method that u",
+   "date": "2026-12-30T12:09:20+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48314v1",
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+   "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill ",
+   "date": "2026-12-30T12:02:36+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.48259v1",
+   "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+   "summary": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled. Players communicate publicly and in private rooms, keep private notes, and vote until three remain. The final three voted toget",
+   "date": "2026-12-30T11:22:30+00:00",
+   "source": "arXiv agents and evals",
+   "company": "arXiv",
+   "section": "research",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.47688v1",
+   "title": "VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders",
+   "summary": "Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations. To address this problem, this paper proposes VocAxis, a lightweight detection framework built on a frozen SSL encoder that isolates neural vocoding cues in a whitened representation space. Specifically, we first whiten the layerwise representations using bona fide reference",
+   "date": "2026-12-30T03:48:55+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
+    }
+   }
+  },
+  {
    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299",
    "title": "UKGovernmentBEIS/inspect_ai: v0.3.299",
    "summary": "0.3.299 (2026-12-29) Breaking Changes On a local filesystem, writing a log to a path that is a symbolic link now raises an error where it wrote the linked file before. On Linux and macOS the same applies to logs.json , eval-set.json , .eval-set-id , listing.json and the embedded viewer files. To write to such a path again, remove the link or replace it with a regular file. Writes that this PR does not change can still write the linked file. Among them: a header-only edit of an .eval log; a strea",
@@ -20,6 +1101,29 @@
     "voice": {
      "score": 0,
      "why": ""
+    }
+   }
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.47343v1",
+   "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+   "summary": "Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood. Rather than treating cross-modal updating as a monolithic accuracy or locality problem, we decompose post-update behavior along two axes: whether updated answers become available and are correctly assigned to the target subject, and whether updates leak across related queries or disrupt prior knowled",
+   "date": "2026-12-29T20:44:15+00:00",
+   "source": "arXiv speech",
+   "company": "arXiv",
+   "section": "voice",
+   "roles": {
+    "agent": {
+     "score": 0,
+     "why": ""
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 2,
+     "why": "speech"
     }
    }
   },
@@ -9797,270 +10901,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "title": "Advancing computer-use agents for healthcare teams",
-   "summary": "",
-   "date": "2026-11-16T06:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 2,
-     "why": "agent"
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "title": "More ways to move care forward with ChatGPT for Healthcare",
-   "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-   "date": "2026-11-16T06:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 2,
-     "why": "agent"
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "title": "The King\u2019s Trust and OpenAI launch \u00a31m partnership",
-   "summary": "The King\u2019s Trust and OpenAI launch a \u00a31m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-   "date": "2026-11-16T00:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-   "title": "At Holiday Extras, dots get to work before anyone asks",
-   "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-   "date": "2026-11-16T00:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://huggingface.co/blog/openrouter",
-   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-   "summary": "",
-   "date": "2026-11-16T00:00:00+00:00",
-   "source": "Hugging Face",
-   "company": "Hugging Face",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "title": "A step toward defining the Standard Model on a lattice",
-   "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-   "date": "2026-11-15T22:00:01+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/our-new-blog-for-science",
-   "title": "Our new blog for science",
-   "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-   "date": "2026-11-15T22:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2026-12-30T19:32:16.679047+00:00"
+   "last_success": "2026-12-31T06:21:45.088818+00:00"
   }
  },
- "run": "2026-12-30T19:32:16.679047+00:00"
+ "run": "2026-12-31T06:21:45.088818+00:00"
 }
