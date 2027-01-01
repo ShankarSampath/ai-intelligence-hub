@@ -1013,6 +1013,29 @@
    }
   },
   {
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "summary": "",
+   "date": "2026-12-31T00:00:00+00:00",
+   "source": "Hugging Face",
+   "company": "Hugging Face",
+   "section": "models",
+   "roles": {
+    "agent": {
+     "score": 2,
+     "why": "agent"
+    },
+    "eval": {
+     "score": 0,
+     "why": ""
+    },
+    "voice": {
+     "score": 0,
+     "why": ""
+    }
+   }
+  },
+  {
    "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.29.0",
    "title": "Arize-ai/phoenix: @arizeai/phoenix-cli@1.29.0",
    "summary": "Minor Changes b366d79 : px profile edit now opens the editor with every supported profile field, set to null when the profile doesn't set it, and prints what each field is for before opening the editor. A profile made with a bare px profile create no longer opens as {} . Fields left null are unset on save. OAuth tokens from px auth login are no longer shown in the editor and are kept on save, including tokens another px process refreshed while the editor was open. Changing or unsetting the profi",
@@ -2136,29 +2159,6 @@
     "voice": {
      "score": 2,
      "why": "speech"
-    }
-   }
-  },
-  {
-   "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "summary": "",
-   "date": "2026-12-30T00:00:00+00:00",
-   "source": "Hugging Face",
-   "company": "Hugging Face",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 2,
-     "why": "agent"
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
     }
    }
   },
@@ -11683,178 +11683,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-   "title": "Introducing GPT-6.2 Astra and Sol",
-   "summary": "Introducing GPT\u20116.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-   "date": "2026-11-17T17:45:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-   "title": "Can AI help build a healthier future?",
-   "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more. The post Can AI help build a healthier future? appeared first on Microsoft Research .",
-   "date": "2026-11-17T16:52:17+00:00",
-   "source": "Microsoft Research",
-   "company": "Microsoft",
-   "section": "research",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "title": "Introducing ChatGPT for Sales",
-   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-   "date": "2026-11-17T08:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "count": 100,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T06:54:40.309734+00:00"
+   "last_success": "2027-01-01T19:52:46.435790+00:00"
   }
  },
- "run": "2027-01-01T06:54:40.309734+00:00"
+ "run": "2027-01-01T19:52:46.435790+00:00"
 }
