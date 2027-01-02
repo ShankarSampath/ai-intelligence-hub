@@ -11545,247 +11545,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://openai.com/index/managing-frontier-ai-risk",
-   "title": "Managing frontier AI risk: From training to deployment",
-   "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-   "date": "2026-11-18T06:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "title": "Advancing chip design with OpenAI models",
-   "summary": "OpenAI models optimized circuits used in Jalape\u00f1o silicon and improved RISC\u2011V core designs, showing progress in AI-assisted chip design with GPT\u20116 Astra.",
-   "date": "2026-11-18T00:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro\u2019s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-   "date": "2026-11-18T00:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://huggingface.co/blog/moe-expert-streaming",
-   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-   "summary": "",
-   "date": "2026-11-18T00:00:00+00:00",
-   "source": "Hugging Face",
-   "company": "Hugging Face",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://huggingface.co/blog/rumble-2-flash",
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "summary": "",
-   "date": "2026-11-18T00:00:00+00:00",
-   "source": "Hugging Face",
-   "company": "Hugging Face",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 2,
-     "why": "speech"
-    }
-   }
-  },
-  {
-   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291",
-   "title": "UKGovernmentBEIS/inspect_ai: v0.3.291",
-   "summary": "0.3.291 (2026-11-17) Features count samples of a finished log as failures with an empty-attempt run and inspect log zero ( #6579 ) ( 7e056a2 ) eval-set selection workers can run their tasks with empty_attempt() for zero_samples() ( #6605 ) ( 2dada81 ) exclude samples of a finished log from its metrics, from Python or inspect log exclude ( #6543 ) ( dcb464f ) hf: option to ignore a model repository's generation config, and record template and generation settings in the log ( #6610 ) ( 33308b0 ) i",
-   "date": "2026-11-17T22:04:08+00:00",
-   "source": "UKGovernmentBEIS/inspect_ai",
-   "company": "UKGovernmentBEIS",
-   "section": "evals",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 2,
-     "why": "eval"
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "Google DeepMind": {
    "ok": true,
    "count": 100,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-01T19:52:46.435790+00:00"
+   "last_success": "2027-01-02T06:14:33.943782+00:00"
   }
  },
- "run": "2027-01-01T19:52:46.435790+00:00"
+ "run": "2027-01-02T06:14:33.943782+00:00"
 }
