@@ -11453,201 +11453,109 @@
      "why": ""
     }
    }
-  },
-  {
-   "url": "https://openai.com/index/the-silent-consensus",
-   "title": "The silent consensus",
-   "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-   "date": "2026-11-18T10:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/business/customer-stories/sumitomo-life",
-   "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
-   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-   "date": "2026-11-18T08:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-   "title": "Research acceleration: The jagged frontier",
-   "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-   "date": "2026-11-18T08:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 2,
-     "why": "agent"
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
-  },
-  {
-   "url": "https://openai.com/index/inside-the-codex-sandbox",
-   "title": "Inside the Codex sandbox",
-   "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-   "date": "2026-11-18T08:00:00+00:00",
-   "source": "OpenAI",
-   "company": "OpenAI",
-   "section": "models",
-   "roles": {
-    "agent": {
-     "score": 0,
-     "why": ""
-    },
-    "eval": {
-     "score": 0,
-     "why": ""
-    },
-    "voice": {
-     "score": 0,
-     "why": ""
-    }
-   }
   }
  ],
  "status": {
   "OpenAI": {
    "ok": true,
    "count": 1492,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "Google DeepMind": {
-   "ok": true,
-   "count": 100,
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0",
    "last_success": "2027-01-02T06:14:33.943782+00:00"
   },
   "Hugging Face": {
    "ok": true,
    "count": 100,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "Microsoft Research": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "NVIDIA": {
    "ok": true,
    "count": 18,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "arXiv agents and evals": {
    "ok": true,
    "count": 40,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "arXiv speech": {
    "ok": true,
    "count": 15,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "openai/openai-agents-python": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "anthropics/claude-code": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "langchain-ai/langgraph": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "crewAIInc/crewAI": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "microsoft/autogen": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "modelcontextprotocol/python-sdk": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "confident-ai/deepeval": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "explodinggradients/ragas": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "promptfoo/promptfoo": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "Arize-ai/phoenix": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "UKGovernmentBEIS/inspect_ai": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "livekit/agents": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   },
   "pipecat-ai/pipecat": {
    "ok": true,
    "count": 10,
-   "last_success": "2027-01-02T06:14:33.943782+00:00"
+   "last_success": "2027-01-02T13:49:12.908939+00:00"
   }
  },
- "run": "2027-01-02T06:14:33.943782+00:00"
+ "run": "2027-01-02T13:49:12.908939+00:00"
 }
